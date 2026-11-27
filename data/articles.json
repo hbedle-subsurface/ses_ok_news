@@ -1,7 +1,1750 @@
 {
- "updated": "2026-11-20T21:44:20+00:00",
+ "updated": "2026-11-27T22:32:11+00:00",
  "threshold": 2,
  "articles": [
+  {
+   "id": "78396aac54ef",
+   "title": "Next Hydrogen, H2 Manufacturing Partner on Integrated Hydrogen Systems - News and Statistics",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdHhfN1JWSmJMU3J3OEYycV92UUNfRndfeDJKOTZsNXZOUktjSGlOUHQyZW9MR1Q3YWpmQU9KN2Z2WS1fV0t1cFhzVHFKZlZVcVVuNnNKeU9hR01wMW9YOUozbjk4eEFqME9JazJDWHJ3LTJJSmpTQjNCZFFXZGxZaWhQTU1PVWlaSkUxMXZKNDNBelVZcHFFN0hHdFliU05vUTIxMWUyMmZxeEVJd3NjMmtUTHlCODN2aUNLMEhvQTJYTkU?oc=5",
+   "domain": "indexbox.io",
+   "outlet": "IndexBox",
+   "published": "2026-11-27",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "hydrogen"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "163e4a3d6f52",
+   "title": "Next Hydrogen and H2 Manufacturing Announce Strategic Collaboration to Deliver Integrated Hydrogen Production Solutions Across North America",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQk00NlZPcTI4Q25HQzVnM0szdkMtUHlZRXAtMkRkMWMwYkw1V1E0eXBTWVpWSWNrclZ6bHg3OTRfZFFLcVBBdks1UjB0QlRybXF0aWNCWFRVbEI2ME1GcUlGY2ZadGx2MFIzY0RkVDJPaFBEM3psTGZYd0xobk1ZN0tOU3V4S2lnalg0bzltRjRjeFJBanhKdXpBZWRqMXA2c2lRbzdaMjlQMmJiRkY0QmJCUUFKZXlSR0xZWC1vcGF0OGlsdzZURFpVcUZuZEN4WUtESy1nZ1JURW9BZjh4c2pfcjJwZUEzLUJabzNhZU4xVWJSSXcta24ybi13X1U?oc=5",
+   "domain": "hydrogen-central.com",
+   "outlet": "Hydrogen Central",
+   "published": "2026-11-27",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "hydrogen"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "72dfd8f30e45",
+   "title": "Balancing Farm Viability and Power Demand: Ag Leaders Navigate Data Center and Renewable Energy Expansion",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80WlE3SEVLMFR2SnRUMktXN01jb3I3TVVvZF9xeHU3TjRCVE9fMWtVX0duUjJZdTZJN290c3A1Ynh5RVBWQW9SZlJZZDNmal9abERNVjFzSFllYUVQclBV?oc=5",
+   "domain": "oklahomafarmreport.com",
+   "outlet": "Oklahoma Farm Report",
+   "published": "2026-11-27",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "81391dcb9d22",
+   "title": "The Top Wind Power States In America",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORTVFLVdoa1BxOWh1bU1YcUpjdkRwN1VfMC1WOHQ1WUZFSlRRdkZsdVlPeWFUYkNtaERqRWVDcWhBRHBnMkhCU3ZMV1pESnp0ZTRqY1NVaV81X2YxU1V5T3JuSzRrY3dtc0lRazdBRlJtdlJYQXBCc1N5NFdBMGJjajlLaV9Jdw?oc=5",
+   "domain": "worldatlas.com",
+   "outlet": "WorldAtlas",
+   "published": "2026-11-26",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar",
+    "wind"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "f956ccab283f",
+   "title": "The Next Big Clean Energy Bet Borrows Its Drilling Tech From Big Oil",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWkdaTkpBRFp0cDVhdDUzemR4dXMzWUNUcjJLclcwWU9wMnlFMjBPbXN3QWVSdDZ1dEZPNUpWcWxJWkdhSXdRa3VnVkRCZWwzSUdmU1B4d0xyc24tY0N3dlFaNFp5NGRyelhINmtqdGdXd2ZGWlBEdVVpMEhwdTl5NmhqYV9WZUlSd0tJQUNkY2lkWVBadE5hMUMzdmhXNmo4WmZGRl9NcU9pMnktanVEWE5sNVBQNjDSAbwBQVVfeXFMTjJXZkVKaGM3TUNaNWVvamJ1R0tjRXlFOHlteVFNdWt2bkxkdzJrZDdIV25VZmZweEdJYjBtNC1OdFU5U3NzdU8yZjRDMWdZUUp4YXJ2OWpmOU00LUxUYUx1SFFlWjJsQ0J3dGFhd2xJN0xZVS1MN2RNOWMwbG1STDE2ZktqS0VvMXBGblNJZTg2Y1Y3dXFLTVlLVHNWeDBySDVrUE9FQVVfTnR6YkVrbTRUeGQ1dllFeVZZbm0?oc=5",
+   "domain": "oilprice.com",
+   "outlet": "Crude Oil Prices Today | OilPrice.com",
+   "published": "2026-11-26",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "geothermal"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "support_energy"
+   ],
+   "score": 1,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "e25ba9492e16",
+   "title": "Next Hydrogen and H2 Manufacturing team up to sell integrated hydrogen systems",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbEZUd184ZVFvb2pzVUJqTlY3el9UX2ZRcWZITUxqX1RIWUNqeUhLclVURnhJQjV3aUdqQXVqcHM1enY5M3ZrQlNxOU9WQnVtVU5hT1RmM2lsM0NTOExQbll6czdtSFdHS3otdTlPakJubXBRNXQ1OVFzTnpYTjRaUzJ1aXV5amR6Y2R2Yks4R1hOWGxMcTRCUEhSVXdRM1prSHcwNDExNA?oc=5",
+   "domain": "energynews.pro",
+   "outlet": "energynews.pro",
+   "published": "2026-11-26",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "hydrogen"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "e375621d0b11",
+   "title": "Itaipu completes modernization of transmission system between Paraná and São Paulo, at a cost of R$ 2 billion.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXdSTWtWV2RhU2ZMYlFKYTZFdF94clVzTGFTOGdSTzBDU3JBSWxZZkgtNVRqWU1KVDFDcVpfdWhaeThVa0F2ZzRSeW1XWFdqQjF2RncwR1BJNXU0bjh4TjlfRUt1aGpScDBOQk1UYWVmMkRFc1BteWRIa0pKM01vZkNXZkRYMUhBSDRyc09odlA5YmVtZDdGNXVPMk1Ed2FyZlRkRFcxdkVHTHdPSUxpNE93SjN6NnNnX1FDUFlYcFA?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-26",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "54327bc66829",
+   "title": "Fixed-Time Tariff: the future of distributed generation lies in intelligent energy management, according to GoodWe.",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObXd0dzJ4WFBkQmRCZFhuN1dxazdmUGc3SVY2UjhXLTFnUzZNeHNrVWg4SHhxZDROSWp4QjQ2SERvQkQxejRsX0FjNWtGa0YtV3IycGxTNldDU1VxbERCY3lvcjFFdUxSQ00tamY1WnBjeHdXa3BRdkZvUmozR1U3Sm5USlg0Q0E?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-26",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "electricity_rates"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "fc50f15e4a51",
+   "title": "What draws data centers to a community?",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOcUZnTkswdTNiZ2F6ZWRGQ1EwdU5zTzFIb3VieVJTSzBTQ01SdUNBZkVqZk5tY1RpZzBibzRzY0ZCYUJoV3dOUmZLZlJZZjVBU1dLanVBTGVNZlItVkduYVhB?oc=5",
+   "domain": "phys.org",
+   "outlet": "Phys.org",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "2f9b0ce2b549",
+   "title": "WEG positions itself as a protagonist in the 1st battery auction in Brazil.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKVWtBV0NaZmxRREtXWUg4MjY1WnY5Q2gwcG5KaU1BcGNhb2xXaExtMUtpQWdjbjRmZGtYSERUbmxnYWJWZGlRRi1NbFFxZ0h1bUd3X05TYUJKYkI2N2VvMTFfV2loc1pHV19aX2pXOA?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "9bb1c51e0045",
+   "title": "US states consider data center moratoriums amid infrastructure concerns",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZi1PdmowdXlvNGVYcENMSEQ2b3FuaGtGbDlzNC15Zy1VUldsX1RHak1sTXhBUFVqaU9fUlNhdWFLQ0hiS1p6VEhYWVZma2lRUkNqSGo2bVFXSHlvRzRwVXZkYUN0S1dzemVPblVYUUVvVWQwOGNkem1ZeTZ0d2ROMGJ2WmtSS0E3cGVuVmNXRFhiSTRfZEh3U1g4V19XbHlt?oc=5",
+   "domain": "cryptobriefing.com",
+   "outlet": "Crypto Briefing",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "8f58ed201e45",
+   "title": "The electrical system hits record demand, with distributed generation supplying more than 30% of the load.",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qVU0zZnpoMmpVSlVpQ20zVEFlY1hHM3dDczRrdFpqelpsMFNvV2h1aWlPN2kyNUpVdDg0cDJhOGdiZVRuYl9haTVUWUdRQjY4SklSZ3NQQllKZm9fdjBwS2J6SU04bkc5bFlKd0FjN3JvU0JSMHcxb0d1NA?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "5f253631281e",
+   "title": "The court denies ABEEólica's request and upholds battery auctions for December.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUTl1alJpbmNBT0lsUVdicjJESFJPa3ZhQU9sMTFFNnBzcF92T2R2Nmw2WEFIa0VILUxmMWVLTnlWX0tjU0dod3BfZTMzQkU1Qk5jTTBQSTZTWVVSNTRqVHo0OUp6WXRYYnlid3kyaEdqekhxbUZ3S2dUQkxtSGd2TU9iNmE0d0lub2JxSHlMQ19HeXF5R2xLcnFwbUw?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "b81d65c1e6b3",
+   "title": "PetroBrazil plans to invest in batteries to store energy.",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVWJybWZiSU9lUmo4elgtTUs4VVV0VkwzNmd3WXFQMGxndElZNXFaMUxyOEo5dFQ4U0NrY3R4TE9reHFYVTdONkpRZXJkbWNLclVZNEhGWGtucDNjWW9DSERVQ055Qml6Z0l2WG1qQXN3Z0hSRmJId0UyaFg1NzVKOG4zdWJpdHNFSTFMUVlaRGEzeG5hbTJ2Ug?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "085078eac82a",
+   "title": "Opening of the free market in low-voltage electricity brings challenges for consumers and planning, warns EPE.",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMkU0TlNNanNVa3JUd1ZaWFd6MWxGLUs1NTUzT2tFNGJxclRWejZRT3VFejFQQkloT1NBemw2QUV0akdRU3dkOVVOdXBIa0N1WEEyczhkQlI1a3A4WXhibTJLTHllSnFnMkVKVkxlTy0tY3Y0SGJoNFZlWVg0N3BWclJ3?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "0f6dc2900b57",
+   "title": "Oklahoma joins boom in battery storage projects",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNDRzTDBZaXJjVEFGa3VnY1RCWmJfZmhYVnRRZk5ZbG5KQnM0endsU0tmSDZxSG81Ny1GdmxVdzBfVzQxNmNZNldlY2trYTdCdko4V21pdl9KcGd2MEtob0MzeGJvWmVTZzBtME1OVEVhSWRMZEZPUDZQVURlTGF4THFDX1cxc3hYSlE?oc=5",
+   "domain": "okenergytoday.com",
+   "outlet": "Oklahoma Energy Today",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "storage"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "a167ae5698ef",
+   "title": "Ohio Power Siting Board OKs 2 of Ohio’s most controversial power plants in less than 8 minutes",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORGJlbkNFQTJyU2tDeTV5a0psTDQ2eEE0eVVxTFZRSW9ZR2w2THdFb1ZVT0JaMWc5M2ZuSXI0aVVXWWdmNFFiZkhfempDOGhXeWZBRDJ2WDdtZUVra3hzZWdLR2k3ektnUFltM1JxVVdrYS1pdkYwWWRMT2hIMkdJem80OWpJTEtGeVo5bUJtZDMtMmtseWRkQ1R0SlZuNkEzdzdBYkJ6cFRqQWpCYjVWbmlrUDBoVEFCNU5tMkVDN1d0UTlNcV8xNlRB?oc=5",
+   "domain": "thereportingproject.org",
+   "outlet": "The Reporting Project",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar"
+   ],
+   "states": [],
+   "elsewhere": true,
+   "other_states": [
+    "Ohio"
+   ],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "97c1e56f5e50",
+   "title": "New Leaf looks to fill staffing gaps as demand for services grows",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVlJNHZ5ajZWRl94ZFZjYjJpa2ptNFQ2enJNcnhsZEJUTmljMTgzTV9hZkJ3YnhNNkVONEFvSUZEc2pLSWNWcHdCakxmbDItZGVDcHlxT3JTRHlKZnZha1k4WldNNEdpWEtac0VJNFBESE94Wk1OMDlXRzZrUWZkdnVQdHZkYWRvSS15Zk5KNTJ3QTViTXNDbnQwTTVaTGc?oc=5",
+   "domain": "fox23.com",
+   "outlet": "KOKI FOX 23",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "d9b16cea3edc",
+   "title": "McAlester seeks to host federal nuclear innovation campus in Oklahoma",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNREVOMmlHanIydUZmSmVVZ0l3WktsSk9XdE1xTjYzVE1maXA5UnRsX01OUlN3b2tfRUlObGhtZHg3d1RvUVEteVVzeUFqY25CbjNuVkNQWlg3TFNldXBqQ1RoVnlJaXBCcF90NUlVWEdRR0RMSU9CUlpVQ09DR3dmcjlPMGpLTmdKWlhxTXJwRWlnaFU?oc=5",
+   "domain": "news9.com",
+   "outlet": "News 9",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 4,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "c896f017d654",
+   "title": "Liquor stores flummoxed by supply delivery issues",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMG9VS2RrcXVjQkcyM0ZhOU1rcWM5MFd1dUNMSFVBaGs1OXQ0ZXNoOGVMZEJQQlI2VHVrblhsWTA2MWtFaFJzaFJISTN3YS1oWWRZQXJNMjY2cDBqSlFGMk1QbmV6VTdDekotMVprMEJyMTJ6VVhCQ2dvQ3RDSHhkYmptcjUxY0tOcVQxbmlNUnRNMm9XZFNKN3I3UjR4Yjdh?oc=5",
+   "domain": "ktul.com",
+   "outlet": "KTUL",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "fb72af06feab",
+   "title": "Letters — Data centers, Texas public schools, vaccines, voting, elections",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTR3ZHBlVnZKeXAzYTNONW9DdkYyaHNnZ2NoX0lsenNGNDE4S1ptSXBkTU1nWXY3b3A4YktvT193LVpVNDVlY0Z4dHVpaVUwU2ZaSWNuS0lKdmFSTk5iN2FwaW5qQjI4NUF4dzlmUFZpaXVQQmtXamxnRWVuUk5xUkd5ell1RW9PRDJpcDYzanFSSzBySFFwb2w4UkpDMlRRVW1SUFZENTd1XzZtbEw5YVRoWVl2LS1YcGlicA?oc=5",
+   "domain": "dallasnews.com",
+   "outlet": "Dallas News",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": true,
+   "other_states": [
+    "Texas"
+   ],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "a15255e39b8c",
+   "title": "COP31: Preparing projects on the energy transition agenda",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PbmZTa3ZvNl95dkVBbUlIRUNUN2VxSkhmdDRTaElQejM4M053VzRrN3UzbDlvZXl0X25CTW5naGZPRkVUT3hvQW41N1JZMm42NnJGNDUyb3BJeHBJLWlHclhNWE5lYTZ2OGtqdXItQ1I?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "tax_abatement"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "5d03495e26d9",
+   "title": "Battery auction: BNDES will finance up to 80% of the projects.",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5M04tVmo0OTBWa3JjZS1ScEY1LVR6WGxvRy03a2wxUDhtX25tbHJKVVZib1VXbWtBZEFUSUhHd3hLT0FWLW9IX3JwSGtDaXFYWlVXblc3ckVaaU1IYWcxUXNTV3hVeF8zdnQ0aWloNnBrdV9TYkRTTkZB?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "36bf2c720e2e",
+   "title": "Batteries in Brazil depend on financing, security, and contracts to achieve scale.",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQXzROQ2xibHhnUnctYThmdUxkRkhpNXAtTjc3NmQ5Yk9ZWTd1Vmt1Y19jSU81QUtHVUQ1OG13TzgyejEtdENMZ2ZLQTZBSTY4ZjAzMDd6N29oQTZpQVFfS21XRDl4Mm9BYW5NRVUyVFllb280YnNtTzN3NU1NRXY0YmdEZl9WZjNtdUJxQlRVTTloTnpjSmNhMTRoTQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-25",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "c256fc6be646",
+   "title": "What to know about Cerebras Oklahoma City Data Center",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02eVBGSXRKd25ZVjJfM09NR1RiWlVOeDdaTU1QZ245MUJLWENYa1dMTXozcl9RNmoyU1l1SVJQRUZvWWR0bk50dEZQeWJmM2R4ZFhFT0ZYNzQwbDZFT2VHekxWZmVVU1VXNkthbVFIcTVvNV81SjNURHR1cw?oc=5",
+   "domain": "news9.com",
+   "outlet": "News 9",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "34017be7d01f",
+   "title": "Senate leader will have nothing to do with a statewide moratorium on data centers",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOTcxMGxFdzg5U2d4MXJiam9MZ3FFempCNTQ1d3l5UkJXZDdCY0pEVU9VaHBGSHVYQ2JBenItTUg3MXBkbTFrdmkydG9GWk11NTFVYVQ1WnpkTVZhZDhIMXh5bFVaeVNDRlgtZGdyemVPeXprOHJCVlFiaFhUbXlpa0hVeWpNNDJMREw4MUp6TE9LMmM1UDY5VTQ2TmF3czg3X0pJalBoQ3JRRVJvQlExVTVPSjdBVFk?oc=5",
+   "domain": "okenergytoday.com",
+   "outlet": "Oklahoma Energy Today",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "af9e47795de1",
+   "title": "Senate leader doesn’t support ban on data centers",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORVdUZWQwdVFpaWpxRG9oVVpnR0JVYnN6dllYZS0za0NZRUlPcC1aeE5vVFZMeGt0X0txUElTRm04UzlaWE5wSHJfU0M0dm40MDZZTVBNS1huZHA0UGxidnA0OUtJZWIxVlRKa0Q2cDd1Unc5WWNXMUNpVnpKN25zY1lOWTB5aDRXb2x0NFAzYXZBdFJMTUZLY2ZKb3lCSkVTVXY2S0xoNzk0Y0hseVZuWUVFX0JyZ1pmMXpWYUZnR3ZXeGhMNEpVcA?oc=5",
+   "domain": "swoknews.com",
+   "outlet": "The Lawton Constitution",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "9f7eb4d86db1",
+   "title": "Ranchers concerned about expanded wind turbines in Panhandle",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNnhYQlA5S3R1WHBKb3pheFd3d3dtUXkwYThHRnhoWFNLOU1NVUpEXzhWcEZyNGd1ME5sRVE5T3ZWVGU0Zl9HLXBvWlN6ZUxFbEtsOVQwa0dCa0d5SVo2TDc4eUNDQ2xJeTlPV1g2RmRvMXRaN3JXLVJfM0ctM0w1OEtKTVdCcjcyek54X3lpTFo1ZlB2a3pqTTQtOA?oc=5",
+   "domain": "okenergytoday.com",
+   "outlet": "Oklahoma Energy Today",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "wind"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "d54760af7894",
+   "title": "Oklahoma cities are pitching a $50 billion nuclear campus. Here’s what happens next",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVElxanNZMFU0d0pGWEFkZ1lNdWtETFc2d3hqMHU5eFUyS2JveEc0ZG54cjFPQkI4Um1TY0ZxZWZYUGhwUTl4QVBlSmdaaEFfTzdONlR3ZXNzVnBpbjJidVQwcFA0NGxxelJ0RlpEMUw3YnA2SC0wNGctYnEtakllekVrVk0?oc=5",
+   "domain": "koco.com",
+   "outlet": "KOCO",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "8d27b75ab81f",
+   "title": "Oklahoma cities are pitching a $50 billion nuclear campus",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM2l6eFVxbVBoSWNKYU9oTXdUN0NGZTRwTmk3c3VveHFwVENMRmtZdEVsRkxKekxUSXY1S3YxU2g0dDBkX0U1ZllTUzZDX2RkN2VSN0txMTNOdDZfME55OEFQanY3V3QxcVZwTEpqNVlGTEVyOE01ZW9JNzNHSnB2S0VkSmM3Nm5KZE85WQ?oc=5",
+   "domain": "yahoo.com",
+   "outlet": "Yahoo",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "aa289a87c3a2",
+   "title": "Oklahoma Cities Pitch for $50bn Nuclear Lifecycle Innovation Campus Intensifies as DOE Assesses",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHp5VDlJMlZTOTI4QzdVZXFUMnFyLWpxemtOVXdvZUFIWmp3VGdSMjJ5N3pzUWZ1bHIzVV9XZEpLeEptNmlTV3E1bjV3a0o2SWpRcC1OTmZNVXRXUGZEbG42YnhTOFNPUndxbXFHQkFHRXJNcmt3UlZMYUdidWtRcDdCa1JkUVFjQW9naTNhZjdKQjhuYkhzVzZKVDVBcmxGYldkM1NrT1k3Wm9sM19LYXRGTUxHZ0VHM3pVWXY1djIybFJ4clE3ZEZxRC0?oc=5",
+   "domain": "constructionreviewonline.com",
+   "outlet": "Construction Review",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "04fc080781f0",
+   "title": "Moura obtains BNDES accreditation for batteries destined for LRCAP.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56ZW04ejZ1MWQyRGFrbkJhRFA5TDktWDF3VERFMEJvb0JPMEhaOFVCbVc3RkF2YktYaG5acXVKZjBSZzU4N3VQS0ZxMmNfZElCOU16TFdfSUxQNnlSSV9rWDU5ZndHNVc3SmUtMlNWZ1pPeHhYLUlhamdLUS1sUQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "2d69cc38910f",
+   "title": "McAlester seeks consideration as potential site for federal nuclear innovation campus",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGZxR1JkOTdFMThzaDVtempIM0NPb1ctcTFNZlBjTHlYWkdWVmRVZWlTNGpLYm9NZTJQM19kb1FNVlJSZGI0dGx5ZHF4aFJuVmRETC1wWWJSZ29HVkpkdjZ1RF9fekNVSXVPTGQxaEVlbmxadGxPV1hHZzhyekpickZubzBjMUNBVjRTT2JyV0I0UWpwVjY4RjNlc3lSMDRGanRWTmNVcnlxR0RkalJhODhyVQ?oc=5",
+   "domain": "ktul.com",
+   "outlet": "KTUL",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "7146ac2d6c0b",
+   "title": "In Depth: Why Oklahomans should prepare to see more data center proposals",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdTQ3MUVEcmJaRVdtakkybWZQTWhOMUh3WjJqYVR0Uk92b0RIU0hjaHU4YS1UX3dRdXZXaUdyZGhGR1hteWRFWFpkQUlnNkRPR28yMlBqelpwN3loVTJxN0xTTW16T0RWM3l3LWJZcDdmTktBM3drQnpveGJ4eGE0WTJlcEVzMUoweEF2bDRIaW9YdkVUQk12VU1zejRMR3g1OEhJRWtIUQ?oc=5",
+   "domain": "fox23.com",
+   "outlet": "KOKI FOX 23",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "fbd7e1ae452e",
+   "title": "Gokin Solar joins BloombergNEF Tier 1 list",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSa0JmeEVBS0xtN3pwWEdqcmlsMjRsc21CWE1UdEYxbEU0MFI3WjJIUW5Nczk5U2habXFHWjBRTTlsd25hcldvV24xVkh6cmM4U3VKX3pXMWoyaFJjWGwxMVJsR3RBMUZIZEYweEJOTU9Eb1U?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "15748db938c8",
+   "title": "Gas pipeline projects win FERC approval",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UeVZIeWVYUjdILTBtYTlDbkxpZ09GZkFYckpfZllBWmdCX1dyNmp2VnB0OEtITDhRam9FZ1BZZjBfOVRTM1BqTjZBQlU4Mm5tdXV0MXkydzZkdzJnODFnY0FzTldyNGl5UXlFVW1uZWloOUJOa0dDS0R5RF9WWU0?oc=5",
+   "domain": "okenergytoday.com",
+   "outlet": "Oklahoma Energy Today",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "storage"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "pipeline_rupture"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "53ac6fdb8d7e",
+   "title": "Fracking, but for clean energy? UC scientists are working on it",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWmhSY0ZDV3BUWkpYXzJqS1lIWFFseVgzbXo5c2tLUTFiVjBEa2RSbnM5RndIWlJiNWlpclhScGVoWFNaSDRMSTU4QWJRdWZ6MW1CNUlad2o0RHhvOFlibUhma19MWU1DQy1Gbkwtc3hSUzJwQk9RZVhLZzVpdmM5dWFGdGN0d01nd0FkallyX0VUb0RDckZKZzVR?oc=5",
+   "domain": "universityofcalifornia.edu",
+   "outlet": "University of California",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "geothermal"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "support_energy"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "792a76354436",
+   "title": "Enel acquires solar plants in the U.S. but Oklahoma projects were not included",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVd5SldMVzVUZDhQelZTS2UxaldIWjNtSjhYWDhHNXAyX24tSUxXRXpvQ1A0bHFIckNzejNFZnA3Y3hfeDd5YUJmUnVZVS04T2xIMDEydF9nYUtRLXpINFVPcTlOeklNcXBtZVV5Q3Y1ZW9OQnV2Y1BMTi1aM19ZQ1QtLThnTjJWZDBSeVd3MW1KYzZENkR3anh6OTBJU0JmY21Xc3BSNXA0TXlYbklXWnFn?oc=5",
+   "domain": "okenergytoday.com",
+   "outlet": "Oklahoma Energy Today",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "95c05be4cbad",
+   "title": "Cerebras Oklahoma City Data Center: what to know",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCdEJCVC1xakQyOUoxLW1GOE9lc1lyN184VDdENWJ2TGFqR280OW5rZUhnX2xHbzhZWWpLdDU1aV9EU2tKQTZfNkp3bDN5Ry1vMXEwMmRROUU3Z1pTTnRhYWZUZGlRMFhmNF85b2tBdlY5NWlPbURTTjJrSjVCUQ?oc=5",
+   "domain": "newson6.com",
+   "outlet": "News On 6",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "8e0c9bcc3e7f",
+   "title": "Casa dos Ventos will supply gold mining with wind power and carbon credits.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObm84X2VUeEZ4dERIbkRVV3daU3lzekdIVVNTMnBDQmRwbk1CTkhGaE9PX1AwTG5xSkx6MkRfVkJJWS0tNU8tYUVPRTNJTHU1WVRmNzhiT2h1UF9EN2JCSFJZcWZqMGVrMklIZDB3RXNyeEN1aFJsN3VpekVvYURWTXZlckVRUQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "7991abd7106f",
+   "title": "About 100 bills in 39 US states target data centre water use",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2FKSHFWNk9HZzUxUVJ0djVVQ0gzQU1LdXI3WDF1SVNOcmJfRXNja2dTQkNoc3h1T005UjdzbXVBbmRhTEp5aFRfT0VLd2RMUFBHUHh5Ym84d1RDOEtEY2VZQlFycHp2UE9kTXBFZ29QemZVVktpbWUtSHJQdG1ycFNPNUdieGd6dGxXYXQ2dzY3LVVsVE1uRmJ3M0RLbEZLc2lMZmRrVkppYU92bXFpRWNBcUVWc3p6?oc=5",
+   "domain": "smartwatermagazine.com",
+   "outlet": "Smart Water Magazine",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "water_use"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "f27f8f9ec134",
+   "title": "ANEEL publishes ECR rules that could reduce the benefits of distributed generation.",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOEJLckI3d3ZSLUhYQWpPQmdpemZpa2pQd3dtd0Zjc3IxbmIxZjJ3V2lVc2hXV2tiWWQxR0hQcXYtc2RTb0lQcHVXZEcyVDlVTHY2c3JKQXQ3Q2JIRHRyN1AteTZ5ZHZKd2gwalNTMXp3VUJxSWF4ZXlTSC1pWVhuazVqUEFhOEFkQUEyYWFvcw?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "39bceb16b1ba",
+   "title": "ANEEL approves the transfer of the Três Irmãos hydroelectric plant concession to Axia Energia.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWxXTTZKRlQzaHRHbDdxUjJRZWEtYXp0RzVkekt2TEw1QlRMY2I5TUNsV1c0c3ZYNUJKVmdJS3pRbXVnSXVFbzdNQ1R4c2dIdk5GbUNBQVpQc1QybmhVNlFkaFViU0taTFBFT3Vkblh6bUxVNlphc2ZpMms2NXJqRG1pRkVsbzljWld6X3pPR0I4dw?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "hydropower"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "3288a96dae4c",
+   "title": "ABEEólica goes to the Supreme Court against the exclusive cost of batteries for generators.",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MOHBTSFBEelE3ejBaZU5zcHViZEc5Nm5NTkdpWTBQTWxsY2NtTHJPc3RpWi1xYzQ0RjNfTlh5UmpJUmN1dURMdzZYOHBzYTB5WUJSYzM3bWprdU5PbDZUX2xIbjltTExsNzFWa2FZYWtTQQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "5a28431517e5",
+   "title": "99 closes deal with companies in the electricity sector to give drivers a discount on their electricity bill.",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOUpqMW5NUFpNc0Zqc0NXT1c5NGp1Qy1peDlYZUhsZm5PTGxnWWhfN1A4Tzg5ZUVWdE96TE5MZXVRZHRlcUJrOFRLb0FXVmpZczNkWnhTa2hpcjV1OHlyWW9pamJhWnBVaFFTRFJMeTRFclpSdGpCWHVGQ1R4UHJnUnRn?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-24",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "a8a19c0f158c",
+   "title": "These Oklahoma towns are vying to host Trump-backed nuclear plants",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNm9NdF9PX29oT2t4RDNYNGpicUpwQ1hkRDhjaTR2RXB3VWpNTWttX2lTVFVHRFJ3NHcyVEdwVUJYM1d1TFV2RUs4YWRBQW1Iak9VSTJNMlh6QXVSUHVnWDdCV1JKNGNOVVdkaENvNWVLVi1zODluN20yMlowM0Y5OVEwblY5NTNJX0hTeWtkVzc1OVV1MUhV?oc=5",
+   "domain": "tulsaworld.com",
+   "outlet": "Tulsa World",
+   "published": "2026-11-23",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 4,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "fd2685db1ba9",
+   "title": "The new energy economy has already begun, are we prepared?",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzkwTEVTVGwxN1RZdk5lTWxybF9pYm9fUURoZEFFNTFLNWZOWUREYlVJb3hzZmdKT2NfUG4yYzJXbE8yX19UZS1oRjJ5SkhvMFhqUG9HZVJiZkNZSFhoNmpQd05zU0duWFR6MGR6dld4TG5iN0p0WWFleUxlaDZuV3prODVEbngx?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-23",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "a6b4e003a176",
+   "title": "The \"Light for All\" program will have R$ 2,1 billion in 2027, 18% less than the 2026 budget.",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93bDFXbTIzWG5yZFctZ1ZfRUE3ZHM3c1ZFYmFobHptUFNJZGhmMEpNMmNldHg0bEE1YWFzX20wTzdTbjl5V2NWVmhxc3BScmdvU042MTFqcFA0XzR1TnV0TjNKdFRzVUN3M0Mw?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-23",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "c572d59e2d34",
+   "title": "Stäubli's MC4-Evo 2 caters to high-power solar projects and floating power plants.",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WUEwyMFUzZGpCT1k3N041dkh0SlpnaGVpNi1IanZ0Ykx1RG8tOTAyQ3J6NXhocHRVcVNITlo1WlBLclFqMllISDhOaTFncWFwcXppbnNqSU9qc1FaQXhSUXVia1RHRlVNVUg0dmFYenAxQWZwRmZSMTgtVUU?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-23",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "436f65f37491",
+   "title": "One power line project is cancelled but not 2 others for Transource",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeTFyUldsMW56YVpOWG5ROEZRMTdETjhFcXA0ZVRQSTRDTzNWU2VUSHVjWUZpZl9vZ3poVmgyTk5EZ3pKSDZ1Q01NRGxfMkw1QThMSjR5eXI4c3BmUTlnbURaUXlQVU52WkhDbkhBeGRKc0pwQkNNNDVLcDJLWWQ0VnhTRG5wTHgtTDhYeV9KbjFLTHRVaThnay1jQ20ySU5INUN0Wg?oc=5",
+   "domain": "okenergytoday.com",
+   "outlet": "Oklahoma Energy Today",
+   "published": "2026-11-23",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "transmission"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "6e45b6de1967",
+   "title": "New regulatory risks and the need for legal protection of investments in distributed generation.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOXB3cEgxaGxUdlN6RkhMSGZMYURNVHoyMnNLUlhhbGJKaGxmNi1mSktTVVA5U2hMZUVBMWxQTnU5Q09XallMVE1wRGZrTDRwZXNzNHNSa2JIeV9jeWdDU1dhbHJtZjFEWmtINmd4OUNYbDRWWXNPQzVkT3dmU2lyUWZHZ0xiNk94NFE?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-23",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "b844fa319f00",
+   "title": "Hounsfield family could face generational impact from proposed solar project",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUkxzZVVPaGtpNzJiT25WWDJMM1RaVm1GVURBOVNOQkxzZ0hRWFhtcXdscDlrNENHUkpXSkt3bmpQUmhQWjN1SHhuOUNFVU9uVDktUW11SUhTdG9qSnUxbTc5YU45ZHB2UUQteXQ4TFpQVkdtYl9wUWoyUkFvMGU3OFBZODNsbHRjZVNBQUZEMWpYQmFEX3poX2FPYXFkejdyVTZGX0pBeHJuRGZycm5Fb19SdFJlTEthXzZSeXhCWWxpamJiTjlycVZYNHo0OHBpWUN4Qm1OZE1jb3lTNXFaY3pqZmpyanpmR0E?oc=5",
+   "domain": "nny360.com",
+   "outlet": "nny360.com",
+   "published": "2026-11-23",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "e19a22a2093a",
+   "title": "COP31 ends without a major agreement and provokes outrage from delegations due to its omission on fossil fuels.",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHNzWHlxS1JOb3NMNHR4czk4UkJzZENDRU0xSUhub0xmS05VOU1qOHVxTFpJVjJ6bnU3dmtsUC04VzZ4dEpkNTFNalRTY0YwSnlkbF9tMW96amVHdFRtSndvQkRkUEYyRndJSnBBYXNSU0szeDlMOFVWY2U0RjBVdFZYbjA?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-23",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "concessions"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "c34580e52864",
+   "title": "Broken Arrow extends data center moratorium",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhQ0xOQjRFT25xZTlHdlg0Z1NteVYxMTJkS2k1Njg0SC1xQmNpZ2YwcFdwOFlkT2FIcmVsdXAyNmNpNjk3MzRpV0s0ZENzbE5Ed09zMEV6RlNNVV96VFdTSzExMV9MX29aZlgtVWZLeF84S2NLOUE?oc=5",
+   "domain": "basentinel.com",
+   "outlet": "Broken Arrow Sentinel",
+   "published": "2026-11-23",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "c5039cd855a2",
+   "title": "ABSOLAR appoints Tiago Soares to the technical-regulatory directorate.",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2cEp5NGRHVFlCb0FZOGY1bXJsQXcxMVZIZjNQV1p2Qk1xYkFmb1ljdllpNEJiQ3NjZmh5XzZXNGVGUGxtckR2ajZyUUZvX2dCS0pOU0FXcmpBblJmcl9qdG8wc1hEbHVKdzJjSS1CNVRPV3kyUm1uTnpKVQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-23",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "25c57dbdc7eb",
+   "title": "Lower Greenville Launches Paid District Parking",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR2k0Q0FFUTIwME41Ym1CTGRVbjVjc1ZBeDdjSG1EeFBpZGJuOVl0U1EzSmVDSjRNV2d6OU4xV2tybzQ2OW9QREtQLWVGSEIxT0tCQ1JsUnIzbk5FR1E2RWNEMnZaWHJQaEFQVVlUM1ZhdDk2WXVncTFndFdoOEFGLXEwYlktY2E1b2RNM0pNY3AtLXhmel9HUkV4WS1nUQ?oc=5",
+   "domain": "wisevoter.com",
+   "outlet": "Wisevoter",
+   "published": "2026-11-22",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "storage"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "496385573d24",
+   "title": "Four Oklahoma Cities Vie for Nuclear Energy Hub",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazRiOUJmTDhKZ3FoU3hNTnlQRGJrbTNiLTktZVQtRmlxdFd0amFVWWljel9fa1lDb3VrdTJHMnhSV3ItcFVSUzJwalVDUWRPM0p5VmFlS05KVVZERWx3R2xtRUxySmxhd2JhNjFGU2xIRVJQdWNXd1VST3pZaFlvOTdwMVlTakRsTlZUa25LNWlFVl93Y1MxMkFiRQ?oc=5",
+   "domain": "wisevoter.com",
+   "outlet": "Wisevoter",
+   "published": "2026-11-22",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "9e517fb7f331",
+   "title": "Warming has gotten so out of hand, nations call for sucking carbon out of air somehow",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ1FBYk92dDJCTjNSTTFnYUtBWHhPTno2eUJHdGlhYTYxM1FWaW83dXItN1hNU3BzVmV3VlZfNTNfU2N3TTYwZ3Y1RlZJVTBYY09tV1lGSDdoNXhseTNLcHZtVlhPRzVlTkhGNmhFQ1FGX3pTdklvUGk1TzFlY2ZaUXZfWjEtaHp6WmN0V2VSUjZ0NFhuamowZXdlWDlkdWIzUHVWbDNENFM1RjktNzRvYWNTdDBXTmszRnRnbURVdG8zR2tPVFF4SXpR0gHKAUFVX3lxTFBnUUFiT3Z0MkJOM1JNMWdhS0FYeE9OejZ5Qkd0aWFhNjEzUVZpbzd1ci03WE1TcHNWZXdWVl81M19TY3dNNjBndjVGVklVMFhjT21XWUZIN2g1eGx5M0twdm1WWE9HNWVOSEY2aEVDUUZfelN2SW9QaTVPMWVjZlpRdl9aMS1oenpaY3RXZVJSNnQ0WG5qajBld2VYOWR1YjNQdVZsM0Q0UzVGOS03NG9hY1N0MFdOazNGdGdtRFV0bzNHa09UUXhJelE?oc=5",
+   "domain": "kfor.com",
+   "outlet": "KFOR",
+   "published": "2026-11-21",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "carbon_capture"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "tribal"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "1fa3c04ac7e3",
+   "title": "Trump, Xi and Putin strike new agreements to reduce nuclear threats",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2p3TlNJbm1DZFhHbkZMdFNmWXFkYms5SnF0dWxsT2VOOVB4MGl5QlFxcGNENjRqWnFEZzIyd3VRV19UNTJfWDUzQ1pzSExMQVY3SFktcTg5dU1YaS1McGtsMko2ay1VZzBpdGJReHlZSlk3bWhHakRPR25Wd3FvUmx0WmJCeTNiNS1DcnBSanUzdlNkblpudVhpX3JxRHU3aV8ySUhxRUk?oc=5",
+   "domain": "kjrh.com",
+   "outlet": "KJRH",
+   "published": "2026-11-21",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "concessions"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "ee91d53c6466",
+   "title": "Texas restarts data center permits",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvdzQ3aWwxRFg5SXpsZ01nWDMxYW41Z1A2NWd2N3RDRUpBVFliUjEzdDlvTy05TERpd09rSnp4RVRqY3pnN2ktb3FnM2NoMlBPUWdSNkYyMGJMZDdUOWljQ3ZLbThGaXBwaWI4WVliblJqZWc1Q2hF?oc=5",
+   "domain": "kjrh.com",
+   "outlet": "KJRH",
+   "published": "2026-11-21",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": true,
+   "other_states": [
+    "Texas"
+   ],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "1d9168b8f972",
+   "title": "Solar system with batteries will guarantee energy autonomy for indigenous school in Maricá (RJ)",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdmNRYWFHbndxcXZmSGJsRWVOMUxJRTV4Tm84YTdmX2FqeGRKV2JrMTNpaDBWd3hiZUtIVFFVZWg3RmJiREY0Z2RPRGdRU0ZhbnczQ0tMcVZqOWQyWmU0WE5vZ2dZLWhZaXJtY3c4a2x3Z3lacU1PemxkbDhtNzBTZXNRajZVQVNESUZkcGRrWVhLeG8?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-21",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "a96255bc1ab9",
+   "title": "Oklahoma cities competing to host potential nuclear energy hub",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODY5cUZoYnVFVlJ6SzNuRVBzekxWNjJHbEd1a1lXOEdzSFdUNE90WGoyRFItOEtxc2diSFdqOERFYk4zb1FQTHRWYXo2MDZfNkFpQ2Q1UDlfdjBoRDY5NzdlZF9ZNUcyeXBDb0dENmNqdkQyMzJ6TVlRTWJSam5Pc0I2N25LX1prTk91VF8waWR3VEk?oc=5",
+   "domain": "yahoo.com",
+   "outlet": "Yahoo",
+   "published": "2026-11-21",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 4,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "852a3d2ec320",
+   "title": "Meta emissions jump 45% amid data center race",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSU0xNWNPeEdueXpsNnE2QlBRLW5UZW5kbUNPWUU0ZER2ekUteUlTa3JoSFpIUWVnUDc0b0JYbkJQX19UTlFWT1lvZG1reWVGRDJ1clNqYXRuRVNRbXZhNnQ1UWJUM01yTTcyT0JmUDRSN19YRnZwajhZRm1MMlUtdEVLYy0?oc=5",
+   "domain": "kjrh.com",
+   "outlet": "KJRH",
+   "published": "2026-11-21",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "2c3fbd1d48af",
+   "title": "John 3:16 Mission begins Tulsa Thanksgiving food basket distribution for area families",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTRkYnl2Q2JodjJFVzRJdTNsS1k5M2l1Mno3SmNiWVV2T09aUWpNMFg1dmJmRWo1ajRURmtkYXhMclR4eVB3LWJLS05qUVlRcngwRGMxMC11VXNHSjZjNFlPaVVaM3RwWThLSHRmZHM0cWktYWxzelh0V0JqVEJaeFo1dTJrYzZSaUZHZzBfR1IxcjYzcU4wOVBic0V1TU15MmlXUndWQ1ZwTnZlUkppbzJhMlI?oc=5",
+   "domain": "fox23.com",
+   "outlet": "KOKI FOX 23",
+   "published": "2026-11-21",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "dbb63fc21b0b",
+   "title": "‘Build It Here’: Trump Threatens Tax on Companies That Put Data Centers Overseas",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaEltY2RENDlKUERwRFR4VGhaNUhiTWZOUUNDWHVncWlMWUhIVmVUcElyRnFCdU8ybUFKZW9tcW9Qek9wd24zdEliWVdmV1ZPanJuMUZycExGQU5lSjZNZ0ZlNnBJeE5TTWNlZWJrT1RhSUFSaUIxVzA3c21SWm5WbDJyTHdpSmNRejlqQ1pmYU1nQ2lQdTBrbjBRTUh5c3ZZUUFWa2V2R2Zad3pTLVRzY2RpYmJyRThHVDB3Z1Q5Q1h5Q3MyYjRCal96YXU0WEp3WnVOcEltNnFxNkdVSU8yaDVXQWtuS0cyUmdWa1U2c0I2MzZYWkJr?oc=5",
+   "domain": "citynewsokc.com",
+   "outlet": "citynewsokc.com",
+   "published": "2026-11-20",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "810df05035ac",
+   "title": "Video: How soon might Oklahoma hear back on Nuclear Lifecycle Innovation Campus?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmhzSzVsd3hMdGEyWXlYTnA2UE1HajQ4ZUYya2h5NWVmZlR0M0hnY2s4bDd4QW1rQXJHOVk1RFZvekl6dHdOTVNpZFg1dTFZY2ZIVVFQMFd0SXZ1UFAyc294TllVZWlybGNjTHhqWm5YcXE0b3N6djIzNjdjZVV0R0Vyem9pNEkzcngyWVVPbzZKblJqZTNR?oc=5",
+   "domain": "tulsaworld.com",
+   "outlet": "Tulsa World",
+   "published": "2026-11-20",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
   {
    "id": "edbbdb5c77ba",
    "title": "Trump rallies in deep-red Alabama to 'thank' loyal voters as GOP eyes a key House seat",
@@ -31,6 +1774,58 @@
    "weak": true
   },
   {
+   "id": "7b64fec56f2b",
+   "title": "Tazewell County approves $400 million solar project",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmpCbTJrbjdIemNyZmJZUzFtZDFPUUdmT0hwUkRfUS1neXVac3JWVUtxSWsxNzNpZG1tSGIwOGl6MG9nRVViejJabnhXME5lUXlZYVZzdmFrTkctZU5lTmJib1VpQ0pPTGFKbkdkTmdvaURvbm1KR1l0X0YwNVk0VklzYmY5aHdHZ2FXdm01MVNSbWZW?oc=5",
+   "domain": "1049thewolf.com",
+   "outlet": "104.9 The Wolf",
+   "published": "2026-11-20",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [
+    "Tazewell County"
+   ],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 4,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "e27f08023517",
+   "title": "Solar energy with batteries reduces CO₂ emissions by 73 tons in an indigenous community in the Amazon.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ01EUUR3RmhtSmI4ZXJHVXk3OG9wb2NwaGJtZE5BUzdlT2YwOW0zZ3ozQm9qTWN6VjlJQk13WjhFd19SM0l2eHhEMEI4TUtwTDI4dXQ1OUFtZTNoRFVJV2w0VmtRa3FJNkI3WkR0cTFzMWFtOHp3cjA1TW1lamtydGt4RTNKV2NYYUE?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-20",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
    "id": "43c104a86adb",
    "title": "PowerCompute tests AI and HPC workloads at Oklahoma cryptomine",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEZQWUhXMmZqcVBtbzFQc3kwR013N2ZRV191RVBuelBTREx3czZTQXpHc25Zb3doeEdfWUdjamhpeTlQSVh4U0lmcUJWYVFWYklRWFZxX2tseVBHMHB5VnM2MXh5TFJKTFZiZFBEMS1FbkNQQlg0WXozUmRtVFJ2dTZoMVdxeW5yYkdlRGpmdE9uLU5hWEZadmFaOTBqZEtudXJKam5wcFJ6QQ?oc=5",
@@ -54,7 +1849,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -82,7 +1877,7 @@
    ],
    "cues": [],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -112,6 +1907,58 @@
    "score": 2,
    "last_seen": "2026-11-20",
    "first_seen": "2026-11-20",
+   "weak": false
+  },
+  {
+   "id": "4a217c51f551",
+   "title": "New production projects are reshaping the natural gas map in Brazil.",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yR1gxUi0zNlRrZkhOX0pZSmhKdDAzTkhUZW94ZGtyRzM2Qm4tRU1jdUtIRjVLNEVUaFBYMldTZlAwZnhiMnpEMlhKc0lDbFdyMl9LaEUxWm0yUXdCb0M4M1BPNHBWS0VJZ2lwdnkySElaQQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-20",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "835ee7281fc2",
+   "title": "Meta reconsiders 2030 net-zero goal amid record AI data center emissions",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3pHQnNGdjRXYWNORWlpaVE3MEVjRWdaX0RmbDF4SjZiN1FYN2Z4cXBDczFKb2FTd3B0ZVJRaWhCbGVldjZsY05TMVNOV0xWRmpkck9wUXFRSXdDeXlob1dFTW9zaFdHNW9JUHRHaHlsV05DdmdRM1RtUFAxM0pkYWJrTUpmc0ZjYkRLZVFHd01Ib3pCaGNPV2IyLVA1UFVQMVE?oc=5",
+   "domain": "cryptobriefing.com",
+   "outlet": "Crypto Briefing",
+   "published": "2026-11-20",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": false
   },
   {
@@ -166,9 +2013,33 @@
    ],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
+  },
+  {
+   "id": "de6201415c16",
+   "title": "How to prepare your solar energy company for tax reform?",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3hPbEs2dC1EdzFhN05xRDFMOG1IbVROSDlfVGlfOHJlTmtQX19HTDFlYWVqTVlNcnR3Y2JDUm1laUhBMEhqeERENlIzOWFQeW5ncnVaLUtnRjNyTldjUlJ1U3dfSWtrUHhUQng5c01YWF94U3F0Z1VEQ1Jja3Y4T1VwYkZydw?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-20",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
   },
   {
    "id": "af2fc6aeb22b",
@@ -251,7 +2122,7 @@
    ],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -277,8 +2148,37 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
+   "weak": false
+  },
+  {
+   "id": "3e65b59f165a",
+   "title": "Data Center Zoning: 40 of 41 Votes Limit Growth [2026]",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3JKRC14dmV6YWl6RWY2d0d5VE5Na243dXN1ZmV5QzRFZEtubGFXRHM3eEczYVM3T2JlRGtCaDNNN0JIRmQ3dXlqZVdDZXNUMDJFWEZIYk5kZ09BbHFLWGdoZmx1OTVtejdHcGpOdGdsSHVCMHgwTVgyazBiclJJaGNVWlpwemZxS2xQbg?oc=5",
+   "domain": "shattered.io",
+   "outlet": "shattered.io",
+   "published": "2026-11-20",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "land_use_conflict",
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": false
   },
   {
@@ -331,7 +2231,7 @@
    ],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -359,7 +2259,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -415,7 +2315,7 @@
    ],
    "cues": [],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -443,7 +2343,7 @@
    ],
    "cues": [],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -469,8 +2369,60 @@
     "health"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
+   "weak": true
+  },
+  {
+   "id": "c9ce708bfb96",
+   "title": "SPP Board Withdraws Mathewson-Redbud Transmission Line",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGRvaTVHMDFkQTRPbjJoZ3FfclFuQUZZcVZMS2JiaF95TlpGdFMwTWl0bnhaNWlRZW1TQ0c2eGF6QTJONUZtOENxM3d2LTY0blFXMU8wazlIX1ZLb0FFZ05LMjZKbEU0dWtVeG1PMkxubnRUT1NIbE1ncl9jRmhibFh1VFd2ZDRuZnF1cko4LWlzcDNvblJ0Rw?oc=5",
+   "domain": "wisevoter.com",
+   "outlet": "Wisevoter",
+   "published": "2026-11-19",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "transmission"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "574b0c101f2a",
+   "title": "Route 66 revitalization grant helps fund $1.6M expansion at Sapulpa auto museum",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzFxSmZiUzI1M2R1V29sdTRicGZodi1NdDNaaWVrV0U0QWVWaTcycTJneEU1UmRNRTFjWGs4eVlYNWl2RGlza1dxVzFwZHlIWEFsRTNEeklERkdDRG1ETzNkY3o4Q1RNeXdHT21ZaVd0V3VYZkFKX2hxdVBFdWhGZFlRSmN6cWhsS1ZiZC1abkpkemQ3TEpBSHZMeTJ6TGF6RzRKd0xyVGcyUQ?oc=5",
+   "domain": "fox23.com",
+   "outlet": "KOKI FOX 23",
+   "published": "2026-11-19",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": true
   },
   {
@@ -523,7 +2475,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -577,7 +2529,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -634,6 +2586,34 @@
    "weak": false
   },
   {
+   "id": "10f3c80a7464",
+   "title": "Enid City Commission approves annexing land for potential data center",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUWlRdVNxZ0V3a2FOUDMtaWRuRi1GUXZJU3B3Skc5cklKM2tlVlNrVVRYMTM5ZDNySWZ2c2lpYUtjNklTbzlNdkNwbkJWMTMwMWNTRGRkNGhYcmI2bmNHTVN0YThGdlJZWTNmek1nMnMyYVZuU0QtZmpILVh2dk8yMEpzcVlCZE85dndkYlJOU3VGMDZzRHhvMjNYYW9jNVU?oc=5",
+   "domain": "yahoo.com",
+   "outlet": "Yahoo",
+   "published": "2026-11-19",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
    "id": "0ce3ae1705bc",
    "title": "Energy deficit in western Bahia opens up opportunities for solar power generation and new businesses.",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGQi1GYkpST1JhLUh2UGJTM3hON1Q5Y09pN2N0a2ZmRjNwYnhMQng4blRKSWlVMUFZRFJadEQ3TEtNdEI1c2t1VzVZZnFVbHYtTDJxQUhiUk1OalFzQTAxS0VXWDl3dmhsOEU2TDRlRHRNaTNLbF9mY3pMM3czYnc?oc=5",
@@ -653,7 +2633,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -681,9 +2661,33 @@
    ],
    "cues": [],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
+  },
+  {
+   "id": "605a664ef802",
+   "title": "ECR opens a new phase of subsidy control and may affect discounts in the electricity sector.",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZGFab3RTN0xwZkxpWnh3WDR0YkhmUEVNcGhqVWdCbFlzNXEwbnlGTFBXSG5Lb2lmN3FlbXZXbmdVUEFDUm50SXRpdVY3V3BIU29hLVZrYkJCckpyUHBjM19GanVVTUxaSlh5a0FNeEJyOVFXNlBmSm84ZmFRRmtmQmM5Y19rdFFxR2NnSXh1eGRIdXJXOHI1R05sZw?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-19",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
   },
   {
    "id": "cc42601e1e58",
@@ -737,7 +2741,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -761,7 +2765,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -819,7 +2823,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -849,7 +2853,7 @@
     "benefits_doubt"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -899,7 +2903,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -935,6 +2939,30 @@
    "weak": false
   },
   {
+   "id": "132f0933ae3b",
+   "title": "Voting on the bill regarding battery costs is expected to take place next week.",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9nUEdwNGY5cVJmMGNuQ1FPd0tBZnVrc20yMTRFbHlteGpENjh6dzFKV1RGa3FJN0hYNzYzZ0JmbDA4Wm5lb0YxTXdWTnpmZTE1aGxoSW9JYVdlZ1FaT3ExSm54d3RrMl9xb3FCOWlWVFI4a0NOVndGSlRENm4?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-18",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
    "id": "f7489fd5a032",
    "title": "University of Central Oklahoma offers state's first MBA in Artificial Intelligence",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdDVNTTFTYUpzSVd2RHZqNUR4UEFtMWIzckRIMDRMYXBKWlU1UEU2MXlhaVB6T0l0ekg0a3AzUE9oSXE2QlpUVF9ISG93TlN4RlVrZkwxd1BEakFxNmpWRVNWU3RONXhCVEpxaERIYXJyQUpiVTRCbUpFelNqcGhJZHFRNGFJbUFEcHYybmo5Z09yYnc1NXRKWXRLSm10TjhZc3Q4a2haQ3VZWGgwNkpsanFoSVFHTHZiX3hiS3d5enY?oc=5",
@@ -959,7 +2987,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -1043,7 +3071,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1099,7 +3127,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1125,7 +3153,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1153,8 +3181,38 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
+   "weak": false
+  },
+  {
+   "id": "0afa30017286",
+   "title": "Google Data Center's Impact on Pryor, Oklahoma Schools",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXB6eGZ6MlFyZk9QT21tU0ltVTMwYXB5bjhGUUdoN1Z1NkdBTnRuUVJrMV9IOHdscmZEWS1vMjk3UDZSRkpxYkViX1RIZWh3MVJNVC1lc3BOSHRiTEVLZFV2aS1MQUdiaDJ2NDVSbUtfQmtCWEQ0Z3VTRXB6RHpDVFZKbS1tcWx5TTBJbjl4RGM3eU5LMVdTanVzUjBzZ3FySjZ3bUlabXhuUGx3dWdSenVR?oc=5",
+   "domain": "hoodline.com",
+   "outlet": "Hoodline",
+   "published": "2026-11-18",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": false
   },
   {
@@ -1211,7 +3269,7 @@
    ],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1238,13 +3296,93 @@
     "Oklahoma"
    ],
    "cues": [
-    "support_energy",
-    "grid_strain"
+    "grid_strain",
+    "support_energy"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
+  },
+  {
+   "id": "e5f3ca6f4c0b",
+   "title": "Data Collection Efforts Recognized at 2026 Angus Convention",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTF3UndxWk5BRFZQQTJVRnpTanVUc2dSdkJxRHRmM2RqZk1YSm1ONmxpaVBwSlozVmRncUdWaktMZmlnU2JvNno2OE1EcmNsUERzdFQxSDJ2NndCMjM5RTQ0anNzcHRtV2NWMFZXRXEwS3NVX25yUFpJNW5ZeEdBdmJUT21lQ1hTZThSUkhhRlZpNUNoSkE5T3ZRU1lPeW1DSWlZMHVELXVaZw?oc=5",
+   "domain": "oklahomafarmreport.com",
+   "outlet": "Oklahoma Farm Report",
+   "published": "2026-11-18",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "80f9c64c8005",
+   "title": "Broken Arrow extends moratorium, hires consultants for future data center framework",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNXAxSU9NeW5sYW5Ea2hBZ2FzRWh0c3BKeHdNc0JPX2JQRTd6M2QwT1F1bkc0V2kyRExiZmhDZEo2eDZVam9MZlZ1WDZjSXppYmdBTmQ0dURUVWRJMXBiQjVzcGNvQkUtN2lfQWMzekYzWFVsLThkeTVFel9JR1FWaWxUY3hmZnN6YlpjWFZGX3ZSd2VYdExGZGpjX284VXZ3SnRIUEQ4WEY2RzVPTmd6T1ZWeld3eXRfNTdB?oc=5",
+   "domain": "kjrh.com",
+   "outlet": "KJRH",
+   "published": "2026-11-18",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "7eedf2c81ddc",
+   "title": "Associations warn of the risk of higher electricity bills with the \"Tarifa Hora Certa\" (Specific Time Tariff).",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONEhMOHB1YTJoTTFGOWVITzI4NEtsZWh5U0VWcXlZdkk3NkRWRWlnLTRraG1ObUpVaTlidVhfU3NNcE9hY253aFFOZjFZcEhYTGdrNU11UmF1OWNuVjRsS0tLZGZucmxaYkFXT3VyVUtGQ3lyX1FOWmxyeGJJZEMwS01XWG5RVlNQaXM3ZVN5WnN6VFhvODRF?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-18",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "electricity_rates"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
   },
   {
    "id": "1e174db96681",
@@ -1272,9 +3410,135 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
+  },
+  {
+   "id": "6cf0fe318ef9",
+   "title": "ANEEL A majority is formed in favor of the termination of Enel-SP's concession, but the vote is suspended.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFckRURlVtZF8xXzVXWFJhaGh0MGJkMkJWd041czVfV1hjSFhVZTlUbmY2ZGJ4dHNsWmFlT2JncHhBdUtlb2syT2l3NG1lZjdRU3V4X1B4cm05WW14X1hlNlVUQ2tLSUdpZVVzTFJ5MWxIVzBxQzcyUjhING0xZw?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-18",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "tribal"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "dfc5664c2b96",
+   "title": "ABSOLAR warning that IOF (tax on financial transactions) on debentures could increase energy costs.",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUT3pwU1RyM1c3Rm9hLTR3ZEZFUndTakRwN2h2UTVKSVY4OTdnTVFOMnRVSVBDS0VrWnlEOXZPM0prS1FzbUE0eTczcFdyY3otYnhjWHptSWtiTVN0Wkplb0wtWjVwUURSeGlGcFpSZTdzWWxBY3FZVF9VUmtmaHM?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-18",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "16c0546f5222",
+   "title": "ABSAE defends LRCAP and calls for the repeal of the charge imposed on generators.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GMExhYS01ZWk2Y2czc0tGbVRqaVRCSlh6TDJyTDhRSnpmVDdOV3VqV2VqRXZfR0JoU29xdFJPd21jREI5alFqQVY0VExPYWdPb3FGemlEdTR1M3ZXbjdxTlNqS0kyWjhmT0g3d29zc19BaWt3amRHdlVodWt1QQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-18",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "0393fd3ebf25",
+   "title": "Tulsa, Broken Arrow leaders weigh data center regulations amid growing public concerns",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY05sQ09xeXNxejQ0Y2I3WjdjU3Z0OEtFOTBOUVBDaFBPV1JjMVdzbE5kWXBMdTVSM3NBYk0yV05WazJKTHRzTHBRYUhUZllkTUNUZjI0ZWhMN0g2TEtjemptcHVyazFGVldOMFRUNDBmNVBTNTJlM2pqVDFXc0xtdjBjb0xnTDA4RlNnZXVnYkxVVDVJUHd6WmRtYklrSFFwekpGNEJFTGgzRmQ4azJ3bHBkYmlQOXBaLUNnRlZ2Xy1ybWZQbXc?oc=5",
+   "domain": "fox23.com",
+   "outlet": "KOKI FOX 23",
+   "published": "2026-11-17",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "015ab2c33e5f",
+   "title": "The risk has changed; is the financing of the electricity sector prepared?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNREE4WklSNmVzNm5GYVBpVjRZbk51VUIyS19hMUZtbDVFdy1JMmVSV2N5SGRFWjFHV2FoQlpiaEJ0RzhMcVloWVpOU1BoWlR6OVRqQ2E0ZlAxcHBrSjF5MTM0bm1NZFRNQ081cHVFc2dKWHBVdXFYWDZFeDgyRXpqeXRRU3RFRzhYYjZHWmc0OTZ1Y0g0UXZxSEhXTFIzUnc?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-17",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
   },
   {
    "id": "2260b71cbcbf",
@@ -1298,8 +3562,34 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
+   "weak": true
+  },
+  {
+   "id": "afd487439a5c",
+   "title": "Renewable Energy Council to hold panel discussion",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2xINXpMRWVzdHVPN3NRQzI5Vm13N3JaTFJ1YzVkZTI5TElRcEdDVW5LbHlub01aNnFvdXBFSnhiQ1VzY0E3THpaSWtHMjIxRGJlbUNGN0UybHdpMm41SXk1VU5TME1PaFJjcVF5a0V5anlXN2V4QmZadmNVMEdQS2pFa29EX29Dci15eQ?oc=5",
+   "domain": "okenergytoday.com",
+   "outlet": "Oklahoma Energy Today",
+   "published": "2026-11-17",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": true
   },
   {
@@ -1326,7 +3616,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1352,7 +3642,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1378,7 +3668,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1406,7 +3696,7 @@
     "drainage_erosion"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1430,7 +3720,7 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1454,7 +3744,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -1480,7 +3770,7 @@
     "tribal"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -1508,7 +3798,7 @@
    ],
    "cues": [],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1562,9 +3852,37 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
+  },
+  {
+   "id": "dd9f60ddf2d2",
+   "title": "Broken Arrow Extends Data Center Application Moratorium",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWEJHd3hsYS1tMGwxeFlGbVcxRHVsbVNHOUJZaklXTnVkTTE5STRKX3l3QkdjWUUwUl9ES1JmNUp2RHNvVXQtTHNPcWd5R1hOTW5RT0ttQlRsOXREd280el9SWW5FLThGa1dhZjVHZTBoNENHUUR2YkJkZkVGWk9NRUY3ekhEZG1pbFc0dmY2b1AwbFZrV3hrQmpva0tHdWU4V04w?oc=5",
+   "domain": "wisevoter.com",
+   "outlet": "Wisevoter",
+   "published": "2026-11-17",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
   },
   {
    "id": "0fbbbe03f3d3",
@@ -1590,9 +3908,35 @@
     "benefits_doubt"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
+  },
+  {
+   "id": "d163bfc95d26",
+   "title": "Armstrong Hires Williams Lawyer as Temporary Chief of Staff",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWREbndjZ0k0TnFtUjFiZ2xLRHN6c0pzNHEyZjdWNldIMVprWmxuNGhxNXVGbTA0Vlh0OFBHa2p3LUdsOGsyZ3J1ZUU4SUtIQkVaZGk4QURGWlZqWmdNNEJ1dHk5LVNBcHhXdk5rdTNpYXNJTkJmNUpQb2pvUEpoNXQ4QkZBX0VnRXpXWThTc1k0MVRkYnlj?oc=5",
+   "domain": "wisevoter.com",
+   "outlet": "Wisevoter",
+   "published": "2026-11-17",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "transmission"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
   },
   {
    "id": "62e0dc15938e",
@@ -1616,9 +3960,119 @@
     "tribal"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
+  },
+  {
+   "id": "ce4c53b4a705",
+   "title": "nowata data center moratorium",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10VEpGbGdMb2YwVFBSSzY5cEF0WGZoTWdnQVU1VkE5RzF1Q3ZUUHd5RjQxUlRybGJ4UWhiajhVSDk3bXVadDBkZFZwNVFNSE1GZ09Tb0M5dEkzbXhqbHhTRklWNlhhMl91SlRSOEtNdEk5WDRpY1FCQVpVeHR4UQ?oc=5",
+   "domain": "kjrh.com",
+   "outlet": "KJRH",
+   "published": "2026-11-16",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "7700c8c858ea",
+   "title": "Who Pays to Wire Google’s Oklahoma Data Centers? That Fight Is Now in Court.",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZEo5Y2ZxNTlfZ1hSekRHNGROakJ3U25CekpMQV9NV0FVVk5ybnExTlM0SEE1VlE4SUN1US1hQkM3Vm56WDRQa3RiWDJtOGpheGFyY20xUWsyQUNOc1dSdFlWNFFRaExkWG5pZmMwNnQ4X2Zrcy1tMXJRX0w5UUlIRDZpQmVnMzEycWpRRGtUcEpIZkdJWktzRHlORmZlMmVrUnpJSE5n?oc=5",
+   "domain": "energynewsbeat.co",
+   "outlet": "Energy News Beat",
+   "published": "2026-11-16",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "af8ffdc3eac2",
+   "title": "What the Iberian market reveals about the future of energy trading in Brazil.",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVzhyRjdhN0F4N1BlTFF5bk14ZDhlSHRPWUFXWGVwVlg3M3F1TjdsMVFCaGFmQllQU3VhaFhhOXBlMVhhTlotOUI3dXBrRjkwYkJPUjlhT2p1Y1otUDJ4VEVwR25IbnNzMWlKYTdfQUE0NzFrUU9laHY5R21YZE1EWjBGYlBVRDJrV0t1SA?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-16",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "01a772ccd2bc",
+   "title": "Thackerville residents raise data center concerns",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHFzelQ5N2h6ZURMOWY0MnNjUmtnXzZOLUk5NUtQUmd0cl9mRFBmWDFwOWJ3OHRGM1N4UllJWjJkd2c5WENRZ1JqNHkwblJNclpWTE9xUHJVOVhabjFrRXRXWjZ6bFVrOUpiUFRVRm5JU2hRVV8zTVFpdWVFVmdiTkdEWXhnU2tNV21naW5NdFZNbEYycVRuZUV2VjNReHVZTlFMck9ycjJobUxRMzhPMDFtT0k4dFJxMXdxZVdENGc?oc=5",
+   "domain": "kten.com",
+   "outlet": "KTEN",
+   "published": "2026-11-16",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
   },
   {
    "id": "ad4bc289f46f",
@@ -1648,7 +4102,7 @@
     "benefits_doubt"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1753,9 +4207,33 @@
     "grid_strain"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
+  },
+  {
+   "id": "e50008009d8b",
+   "title": "BESS is already viable; the challenge now is to scale it up.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXR2YlZYSmM0bE1XbGlyc3pMM1ZudUxfcjhlcnFVVnB1NThQek5RZzVvZUU3YlhUMTlINUc4QnB2QUQwNl9rWEZzcFdlYk16bkNJWFlrVzNoZ21JOV9LSGxqT1NmT3Y5SnZGZWdXNlZVUzZKbXdYSFdUX1lQU3VmaEt5UXNTYzl1cEhZ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-16",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "storage"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
   },
   {
    "id": "4b57da221eb9",
@@ -1781,7 +4259,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -1805,8 +4283,80 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
+   "weak": true
+  },
+  {
+   "id": "370826088683",
+   "title": "ANEEL clarifies which distributed generation (DG) consumers will be subject to the new charge.",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUEZ2elJmY0QzMi0yaHd2WHViM0o2dTZjc3JnNncyMm02VVhLVzVWdTA3TUJ2VGhmcFhoVXRGbjM3aGh6LW1GMFYwaXZzNTFmdlE1aGV4ME9VbWdGMUhEYXYtb0stWDE1WG4ta0ZYMEk2NzJpMnZQcnY2U3ZqdHJKM29WWGJGQUx3NElEajRNNXB1bk5nMkN3ZjM5SXdFOVhMazgyamFlcHg0TDFRNkZHV3hTVnBibERUcE81aGx5a2JoRHRCcG9lWm5WN0lkTHBfWERnWkpDUQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-16",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "41b49b55e481",
+   "title": "ANEEL analyzes proposal that foresees cuts in distributed generation without reimbursement.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MbjhmNTJBMl9tS0N0clNLaGlHQ0ZrMFM0OTh6WVlDZlBLNXd3aWxWckh2Ykh6SnN2TE81eUVobDhTRjBMZXhaWXhQZ1RpaXgzdk1Pc0xYY29MTEF1VVFTRjBndEZOZndNVXB0bC16dU4tdEV5VUd5UG4wSmFydw?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-16",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "cec10dc5b7bc",
+   "title": "ANACE warns of the risk of legal challenges to a new charge in the sector.",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVmpWS0dodFZMcWxfdUd2ME5aUWtZUFdTSGpTQklNY1pyRWxncDJ3Y2d0Y3o2NXQzRnk2cDNid2FKR0FUNk5GREw5cWQ0M3FqVEhBN0JQNzdvdVNOMnhnY3F0QkZJa1Q0WGJ4aXY0aHh2cFJ0NlRscGtaRXpaX2NfU25B?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-16",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": true
   },
   {
@@ -1829,7 +4379,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -1857,9 +4407,37 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
+  },
+  {
+   "id": "aef49d43098b",
+   "title": "Lawmakers fight regulatory approval of Google data center power plan",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2Ztc2QzQlJuTzMwWS02Tk4xdHlqZGF3ZDVXd2JNaW5pY2FZaHRBczdtV0cxenNuMmcwcmhVWE9GMGhQT1JGWGROa1dpVnFoU19oejJUekZjdGlvYWh5eXBUQWpvUEJPRzZSaXR1R3BjSWphTzlJMDFkdU1oS0JtdWNzbWlTRUxyNUdJZUFfaVpGcWNLRjNUZjJfa2otb0dfVVZJVXZmNFlSWGFkQnFyYnQ3RG43dmJxQU1fc19CZw?oc=5",
+   "domain": "oklahoman.com",
+   "outlet": "The Oklahoman",
+   "published": "2026-11-15",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
   },
   {
    "id": "b72111f0e9aa",
@@ -1907,8 +4485,32 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
+   "weak": true
+  },
+  {
+   "id": "5a35d1fac9f3",
+   "title": "The market gains a new tool to monitor free energy prices.",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PcU1vVm8zVUtrSS16VENGSFNTY3N5N1B3S0ZMdklEN2tIdEFiSEItVUN3SkI4RGgtUlVNWkoydTU2RkxUS0N4NXk3ODlqbkdVVk42dlpWQkoxMTdPQzRad2xybDJVUlFYc3hrb0YzRmljal96?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-14",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": true
   },
   {
@@ -1961,8 +4563,82 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
+   "weak": true
+  },
+  {
+   "id": "705b4d30ac27",
+   "title": "Taesa bets on AI to accelerate studies of new transmission lines.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVlZMHJoc1V0TFotaFpOTm1zcDlIdk1yM1UxdzZUal9BbVJEbGtTN2pxaTNFMmZLNXJJSWRpR19uQ3VVNGNuYjRCT2hiemJhVVhzZEQxMXZvTVdialBrWlYzMGw4Q2JmZUtLbWRLa2g3YU5JYUhwdENRRjl0QVlFTUhIUmhPbzI3QnZVRURfTlpHLUJ3Znc?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-13",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "transmission"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "30176a9466c4",
+   "title": "Storm causes blackout in Morocco amid speculation about cyberattacks.",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SNGc4NkJ1ZjROWGs2OUtPTjdrR3drSG05ZHlQRXlNZFUwYmZRVktsTk9qcUZrR3psaFJmUHAwVlhKVlZlc2QzbEo4WVBxeGludEFETzlZWlc0YTVzT2RnekZRRnp6NklfWkQxMjVTOU0?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-13",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "grid_strain"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "98a311a91074",
+   "title": "SolarView launches CRM that uses real-world consumption data to size batteries.",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1keWtfVnlscDRHSGZJTjZ0ZjR4MzdOUE9Oai1oNVdPZmFYNEVJWU9KRHRod1ZwWURKUkNZSjNlTHFNdWRmT1Z4WU1xZTlzbFEwNWhkY0VQNXlsNHNNTWIxSzA2ZWs2TVNLdlBzN2tYSXNNZjVIaWxkcg?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-13",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": true
   },
   {
@@ -1985,7 +4661,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -2042,7 +4718,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -2097,7 +4773,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -2153,7 +4829,7 @@
     "farmland_loss"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -2288,7 +4964,7 @@
     "tax_abatement"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -2312,9 +4988,37 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
+  },
+  {
+   "id": "95c12b3363fb",
+   "title": "While many Americans resist, China embraces AI data center boom",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc1BMUW51YVNXMkwtR1hzYS1jTVowbFVIV0NhaVg0NUFid0EzdktYSl9ZdE01MVRzUjZVYnVUN1czODNxRVJzVWVfLWJ5QkpjdnQ5QXdlbU82b3RJUHFQVXJiaTdwQWhnVjlqYmdsSmVhUlNSY1psanQ1cU5BRmlNNkZFOXFLcFBuMm1idnVPVE5UdU96LWtPMXJwS2FiX3luMm1mdEtB?oc=5",
+   "domain": "news9.com",
+   "outlet": "News 9",
+   "published": "2026-11-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
   },
   {
    "id": "196b9b9eacd6",
@@ -2340,7 +5044,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -2370,7 +5074,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -2422,7 +5126,7 @@
    "via_states": [],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -2450,7 +5154,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -2478,8 +5182,34 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
+   "weak": false
+  },
+  {
+   "id": "95a4bdbd61d8",
+   "title": "Meta Signs PPA for Energy from 200 MW Horizon Hill Wind Project",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWlCblZ3eFV2REppSU9JN3NDYkE3d2JBZzhkU05RVV9pSFVfbnlVS1REa214V0tCNWhySTdqckh6VzgxMjdFSHZSOGZHaTR2a2sxZ0J6OTUxYjRsM1FNbC0xaWZ4RHRUbUltVVA5S2hJOXRVN04xVExzM09vUkpDOUZqSE9qXzlsTmstR0Y1U0xmbkllak1weHE4d1VOeTJBbUZqX2dIbk5EczUwLXlubUxSLUpETnNU?oc=5",
+   "domain": "environmentenergyleader.com",
+   "outlet": "Environment+Energy Leader",
+   "published": "2026-11-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "wind"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": false
   },
   {
@@ -2612,8 +5342,32 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
+   "weak": true
+  },
+  {
+   "id": "e02243faaebe",
+   "title": "Controlling inflation in Brazil depends on cheaper electricity bills.",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzVzVnN256TGtVb3lnMnd0dlBPTXRXZkwxcFpsZTEwdFpnbEZ3R0pmRUt2V0ZLdTRfOVVKQV9vcGtEVmlnMGFueUg0bzMxdG9ROWtZQktJaHJmLVljRWV2LUZiRXRhSVdidHlzZnA2T1RtNWFKRmNHZnJ6dVQ2blE?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-12",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": true
   },
   {
@@ -2640,7 +5394,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -2664,7 +5418,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -2695,6 +5449,36 @@
    "weak": false
   },
   {
+   "id": "34ab7a25c18c",
+   "title": "Who pays as U.S. data center boom puts pressure on the power grid?",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDhpUVFiallBbnJYWllqdnk5QV9EeWduQmNtejMzY3JrQzYwY213eEZCRGgzU3gtQk55dFJfTThSRzhRRExHTS1Wak9zZzU2cV9IQ3RjUGU5ZlBkLUFNWUwyell0WGRPSWZTWEdDVFp6R1VYNHlwdGtsbk92Ym0tQ1VyRVdyMW9mbkM2bzVSbkpsS3FkTGRSR2pDQ3lZQ3U1X2g4RGdRb1NSOHNJTWNn?oc=5",
+   "domain": "kjrh.com",
+   "outlet": "KJRH",
+   "published": "2026-11-11",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt",
+    "support_energy",
+    "grid_strain"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
    "id": "45ce92a285dc",
    "title": "What to Know About the Mead SmartTec Data Center",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQnFweVczd0Zaamt5Ti1iUm5FcVFNM0lxbnlJaE5jdmJWRDhaSTFjajY5UXJTS0lWLURtQ3pZMnNXNjA3VVNkZU4yek9pRUd5VnhudTRuNWpVdlo0R3V5c0FZT1puTDRsSmpGYkVxRmlCZmw1VVhQeFJoOExHcDg2NVVwcWh4b2dSTjk2Q3l1M3ZsNVBlZzc5ay0zVQ?oc=5",
@@ -2718,7 +5502,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -2770,7 +5554,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -2843,11 +5627,11 @@
     "Oklahoma"
    ],
    "cues": [
-    "rural_character",
-    "benefits_doubt"
+    "benefits_doubt",
+    "rural_character"
    ],
    "score": 2,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -2876,7 +5660,7 @@
     "tribal"
    ],
    "score": 3,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -2904,7 +5688,7 @@
     "support_energy"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -2932,7 +5716,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -2986,7 +5770,7 @@
     "benefits_doubt"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -3016,7 +5800,7 @@
     "benefits_doubt"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3044,7 +5828,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3072,7 +5856,7 @@
     "benefits_doubt"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3100,7 +5884,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3130,7 +5914,7 @@
     "benefits_doubt"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3156,7 +5940,7 @@
     "electricity_rates"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -3212,7 +5996,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3270,7 +6054,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3296,7 +6080,7 @@
     "support_energy"
    ],
    "score": 0,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -3322,7 +6106,7 @@
     "electricity_rates"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -3348,7 +6132,7 @@
     "tribal"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -3403,6 +6187,36 @@
    "weak": true
   },
   {
+   "id": "411ded13bc16",
+   "title": "Proposed Ardmore data center not moving forward | Oklahoma Headlines",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa0RsOENTcDJ0N2tTX2dHWTlmTEQwV2JnM25SbHZiNGJSejBUZGVDRzlJMXF4RWtKWHpzXzFJaG1lVGJLQkpPaWREdDd6MTdZczF2NUV3NEJZTU1nbHFaNHk4V3ZkR2JZdGpvbVpfc1QweXVKTXJBLWlJVW9NdmladXZhNGsxYWZOM1VEeDF3cEJVN1NWMVQ0RGp6aGxFQTM3QTRZU0VZTXQ4RWMwTlUtTll3MkVLTDEwRGRCMko3SE1Cc2pBVzJJUWI5RTNlMjhaUGRmcE9nMUhsUQ?oc=5",
+   "domain": "kten.com",
+   "outlet": "KTEN",
+   "published": "2026-11-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
    "id": "ac1ac04985b3",
    "title": "Pawnee, county officials meet with developers over potential data center project",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRUFUNTI2Snc4cUNhY0VMdTVDQ25QZFZIbm9Xa0RyV2lOZGlNX0o5SDB0VWYwN21ieGM3S08tZWdOSzdrWnZRYWJ6cVNPRXlxV1FqVHpCUlUyS1ZlWXJlN3QzeUtqeFNzZlRadUtXX3dQa0IxZDVKRVdvcGZVQ1lHR3hiTGI5SWlSMnk2NmswU2N6WE9OTEJKaEtJX1p6cDhnbHlpRGNQRXRORG0waGZ2bDNpSEZQSVdPWUE?oc=5",
@@ -3426,7 +6240,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3454,7 +6268,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3482,7 +6296,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -3508,7 +6322,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -3537,7 +6351,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -3563,7 +6377,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3593,7 +6407,7 @@
     "notice_process"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3621,7 +6435,7 @@
    ],
    "cues": [],
    "score": 5,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3649,7 +6463,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3677,7 +6491,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3736,6 +6550,33 @@
    "weak": false
   },
   {
+   "id": "91a45402e2ea",
+   "title": "Near Chandrasan village in Gujarat, 2,460 feet of steel trusses turned an irrigation canal into a power line, and the water below stopped losing 2.4 million gallons a year",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nWWM3LXNWaEtCR3lFalhOOFVTYlMyYnFmaGJIVVJyYVNYVnRqQndCQThkd0JLX1IyUEhrMG9WY0s2VXc3S1hlVTlSSHc2SU1ia21ZdEo0RmVKell5UkJaeWtqVk1CUGtjVE56WUZnZ2ludw?oc=5",
+   "domain": "energiesmedia.com",
+   "outlet": "Energies Media",
+   "published": "2026-11-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "transmission"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "water_use",
+    "corridor_land"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
    "id": "ab6cea16255d",
    "title": "More than 2,5 TW of wind and solar power plants will need to be upgraded in the coming decades.",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSUhhYmlMX1pkcFl3TndhTWc4QldiSzdMOVowbmthZ1pLR2RtaWQ3d0dWLWNFU29qNWl0a3JHZ2RZZ2V6YTZoT0Rpa2kwOU96VGFDYWZMTlNsdVpyQWJreWtGS0pvVVdiMFYwd2Z4ZnJudV9hdElPM29VQTQ2RnRIdWdxeC10Q2VmakE?oc=5",
@@ -3757,6 +6598,34 @@
    "score": 0,
    "last_seen": "2026-11-13",
    "first_seen": "2026-11-13",
+   "weak": true
+  },
+  {
+   "id": "4d0552d26279",
+   "title": "Landowner speaks against proposed high-voltage line that would run through Ottawa County land",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNkszUUU2VmR4Tkp4VUtRVXB1cXhiZDZJMGI2YUdTRkl4XzcyZ25pT29RODltcFhIWW9uOGRRcTV5cWVjZWVhYTZqcm9Rbi1JMWY4N09tMjJWNFlEbTVkRU5aajI2RGxSTURKbW9RbFhHOFhPWllDdURiSVczZmFSVzhndlZIdVZDS25Pa1FkXzhfNGcwWDdWX25PM1Fac1QwMDZGZ19Ld0ZUemFGdUZzNFFOUGVpckx3bUk0TDg1X0N5eWdpZWRoTURNbXh1N3h5bWhkbm5ZVHB5ZVRMSjNEQXBVVnpHWFEw?oc=5",
+   "domain": "oklahoman.com",
+   "outlet": "The Oklahoman",
+   "published": "2026-11-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "transmission"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [
+    "Ottawa County"
+   ],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 1,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": true
   },
   {
@@ -3835,7 +6704,7 @@
     "benefits_doubt"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3859,9 +6728,37 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
+  },
+  {
+   "id": "0b73963edaef",
+   "title": "Data center proposal draws a crowd in Atoka",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWXlpWWVtNUVmaGtTX2N3ckNaWXR3aDdzTkJMMGZzaVViSXI1X1otSzFoeWFWbm9CMU4teERxbVJUeTJoVW9zRU5pdHNFMV9qWFdZXzJEZmtfaklBMWg2WXJrWTh5Skdkc3VHQlZDXzRTOTRMZFBxM1hzblRjOVBqOHY5VzE4T2VjVFpRMjR1bGRNNTEtZ1dNbjl2d0lNZkpKOTQ5S3hrbE16VHpWdWdURDZxektmUDN3MzA4?oc=5",
+   "domain": "kten.com",
+   "outlet": "KTEN",
+   "published": "2026-11-10",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
   },
   {
    "id": "5ea433d99e24",
@@ -3917,7 +6814,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -3995,7 +6892,7 @@
     "farmland_loss"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -4021,7 +6918,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -4049,7 +6946,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -4079,7 +6976,7 @@
     "visual"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -4103,7 +7000,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -4155,9 +7052,70 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
+  },
+  {
+   "id": "5182c3e5555e",
+   "title": "Mayor of Yukon, Oklahoma ousted after support for data center",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYjZmVkxjcFlsdWYxb0M3QWRsZ181eXBHODlNVGlubVFMLVZQRjVmNXlKb085Nm43MGpscTlXeWFCaldjV3pCLTZ1WlVwQ1JKZmxJcm5SRmJrVk9TTHd0dGFSUDJMQ1R3TjhYellxQm04MFRKbDNqVnh2NzJ4SC1EcFZSZXk5aTFMMGNNd0c0bkxWU2o1d1FUcG5oZTAzVzVVN2ZiRWJfdzZtdkdFTFZyXzd5Z3pSNy1PcXRlN0JtVUVzS3ZqQ25nZ3Nn?oc=5",
+   "domain": "oklahoman.com",
+   "outlet": "The Oklahoman",
+   "published": "2026-11-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "43dd9e4d3ee8",
+   "title": "In The Know: Will Oklahoma data centers put downward pressure on rates or raise risks? | How much will PSO rates go up for customers? | New Oklahoma public school grades show mixed results",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZNk1CUFRFRFVCdnhmVDc0N3BpMW4zU2hkalF3RWN4QXdBMm5DVTU1a0hxdGJra19xWjFLUTFXdC0tWEJNUDFRWGs2WDI3NlJwTHp4eW5Jaw?oc=5",
+   "domain": "okpolicy.org",
+   "outlet": "Oklahoma Policy Institute",
+   "published": "2026-11-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt",
+    "electricity_rates"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
   },
   {
    "id": "a63c3e56b253",
@@ -4179,7 +7137,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -4203,7 +7161,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -4231,7 +7189,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -4257,7 +7215,7 @@
     "tax_abatement"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -4285,8 +7243,36 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
+   "weak": false
+  },
+  {
+   "id": "7b0f4aa9af9d",
+   "title": "Data center developer accuses PSO of favoring competitor in lawsuit",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSlVWWUpRTFotN2pUZkFETlpOSTNBQ29odTUwOUt6S250U2cxa3BsWG1fY3JlSktmVXkxVXdQd3BWTVZMQmlIT1VCbUw4NUd1LXRZQ0tyZnhtcldhUGF6ZXFwTGdiUy04SUMwRzN5TUNramMzUWNCZ0JodEdESWZqNzZ2Z0NkclA1X1hjRVYzcmltVmpia21z?oc=5",
+   "domain": "tulsaworld.com",
+   "outlet": "Tulsa World",
+   "published": "2026-11-09",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": false
   },
   {
@@ -4313,7 +7299,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -4341,7 +7327,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -4389,7 +7375,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -4415,7 +7401,7 @@
     "electricity_rates"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -4442,6 +7428,34 @@
    "last_seen": "2026-11-13",
    "first_seen": "2026-11-13",
    "weak": true
+  },
+  {
+   "id": "cb7387bc4ba5",
+   "title": "What to do with the Oklahoma County Jail?",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3eDY5M1FydE9hWkNLb2djX1EzY0Y2ZUxJQmhRNDJHU2JhQ196SExLeXNJNFNrV3NlN3NjUm1IZkk3TFZnV3l0ZENUS1BEWFhYQ2d4Vlpwb3dOT3g1Szdja0RXSmprT1dKMFU3UG5VdHZUTW9Ia2JiVGF1RQ?oc=5",
+   "domain": "nondoc.com",
+   "outlet": "NonDoc Media",
+   "published": "2026-11-08",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "wind"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [
+    "Oklahoma County"
+   ],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
   },
   {
    "id": "c712d17dfb18",
@@ -4571,7 +7585,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -4619,8 +7633,36 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
+   "weak": false
+  },
+  {
+   "id": "3055ffa5b47b",
+   "title": "Harwood, ND voters reject data center restrictions, support Applied Digital project",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaXJqX1dZbjhjT2k3dHRMWm9EMnc3emp5ckkyY1JPNnFkWVZFeVFfMl9DNkg3enpGckpMRHgtNnhpRC1WVWNhb3NCd0t4d28ySThBUk5oc1YxbFpXMElpWFJpSmJJeXlhcHJLc0FIYjh6UjVBSV9uVm9Pc0xIblNZX0dJRnhCc0xXV3o4N0RHRmJGUnpTWVVLdzhkcDVlRDZNSmZR?oc=5",
+   "domain": "cryptobriefing.com",
+   "outlet": "Crypto Briefing",
+   "published": "2026-11-07",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": false
   },
   {
@@ -4675,7 +7717,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -4706,6 +7748,30 @@
    "weak": true
   },
   {
+   "id": "92cdcd7285b6",
+   "title": "The ENEM exam will have a special security plan to guarantee power during the tests.",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPempqbW5yR2tRMEE1ekJ6NjRFUlR4bGUyT3dwcEhIbkdoOUhETDlqMS1na0pmbm5qQkxRZDZlOEcxWFNreTh5T2JNeVlZdFk1aTdXWkhReUQ1NzBGR1RYQVZGVlFobnNXOW9lSHhlM2h2UQ?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-06",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
    "id": "952733f06770",
    "title": "Strong winds knock down 6 transmission towers in Mato Grosso do Sul.",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOblhHM2FIQUJMM3AwQ2tfRkZReUJ2WTNCZ1AyZ3ptQWN5SzRhaEdRTWFFRC1lQmNoS1g3M004czg2anZhOXF0UmVWa1RTQXgzSXoxb3J4eHFDOGZFUHRuMFZ5SUcta0p5eENtb3d6QkRJWDVRSS1paW43UnFKdDBmZk01SXgxWFlsZE1QTUNmLS00R0x4VXVubVNZTDVxbnhWM1E?oc=5",
@@ -4725,7 +7791,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -4814,7 +7880,7 @@
     "rural_character"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -4866,7 +7932,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -4940,7 +8006,7 @@
    ],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -4993,6 +8059,106 @@
    "weak": false
   },
   {
+   "id": "311a061b51c5",
+   "title": "Developer Sues PSO Over Data Center Power Access",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaWc1YmJvcHRwNXM0Qm5DbVBaVDNzUlZkZXJKbnJKQnpOTVcwS3F3OXhSbFZjajJfNzh2YmZENzMtMHdyaHRlQnVyQWlULTZ0bnI1TUNzTXVja05ld0dHOFVFdFJFUW1sYmJiN2JRbGlvOTlwSzdqWU1ISVBPYU5QUWFNM2JYbU5KeGpaR1JfLUJSZw?oc=5",
+   "domain": "wisevoter.com",
+   "outlet": "Wisevoter",
+   "published": "2026-11-06",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "80462dcef8e4",
+   "title": "Cost of green hydrogen rises 26,9% in Brazil, according to a study by CELA.",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HMTZsT2QwaE00aU4tX3FhNTN1YmozWTIySFlxYnBFNTFGNGlzZkRseGd4bWstM3A3ZHJpSkxEVXBBeERIU2RWYzBIcWZYYS1lamh3UHdkSEVMVlNZZmNZZlBLOXhuVG9rckdNQ3ZQWEFkOHhFX0NNQWYwRFE?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-06",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "hydrogen"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
+   "id": "d3b862923c6e",
+   "title": "C&I leads the battery market, but residential customers triple their contracted volume.",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90WkhoRV9zSFVPUk5wV05uZlZHVlM5WXN1Q1ZxcjhGaFotaDZlVjEycklYTmgtejN4SXZBNXMyQ082dnZWcVl5QzYyX2MyQmdSU21MLUxybV9QWTRJdWxaQnotNzRtU3o4UXRkZDZMWXdsUmZXRkxyOEkwc2o?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-06",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "1b9e324b8bab",
+   "title": "Who pays for the network? Prosumers, reverse flow, and the challenge of charging for cable usage.",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVRTYTdQcGpfUVg1aU4zNlZBY0htc2V1dlJLMUhYaElUZnIyNWpmSkZZVUY4cThIcEw2cmRjNUhfTE9mNWhyNHR4SUpMeDVXMmNLRS1aTjdVeVc1czFOal9LV1hVUjNtRXExX2RlcXludzJPZ2RWZnFHTGlPOE4tQg?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-05",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
    "id": "4713669ef064",
    "title": "Which companies stand to lose or gain from a data center slowdown?",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVjJYYTZ5eWRmUzZLRkMzMFFRcVJMM19uejNrOHZEQlZkaVlrSHFwdGJ1VzBBVWZzY1JzU25uWm45dkM2bWNNdTRyUEFGdjh5U2VQM01yUk1oRjRPbHAxM3oyXzNwZkRhX050cXlFZ3dWUFVjdkNySTJIMU04LWo3SEdB?oc=5",
@@ -5016,7 +8182,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -5120,7 +8286,7 @@
    ],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -5148,7 +8314,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -5279,7 +8445,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -5359,8 +8525,34 @@
     "tribal"
    ],
    "score": 2,
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
+   "weak": false
+  },
+  {
+   "id": "7de8e0bf0d78",
+   "title": "Crews respond to fire at NextEra Energy Resources Solar Farm",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTVdrT1dCdGhYNmVLamVqM1JHNGlKM2NKd1ljei1TTEZQWm1pWXVPdWNsUVl5M1QzdER4M1UwZlByVVpndTg5ekFDNzhVWDhDaHhXcDgxa0czaUpWUVVNMm5DNDNJb1JQellWakFVclJJUWIwdFdXSUxZYzBrTzl6d2hDQVhReHRPSUFVeThfZ0ZkMVVLQzFGYzVKa0FRSnV0OERYbHBXYWhIelN6ZFHSAbMBQVVfeXFMTVdaZmFxSFFIaFpfRmZDNW5XRWtJS2NXS0F1bG1tWGF6NUxoOWFveW0tT19FZkxzSFptR25HMkZJT3N6R1cyWEJJRmtmV01zeDFKVTMyWFlYaklpdHJVclZ5UHdLRTJmRF93TzNfTGwwQ2xKNTBnRjR4VjRZaWdiNGR2OG95LTBtMkxyVjhTdjdTbzI5OTZnVXpqZnI2TGo4MVhnRlBleEVoT1RwelRDekpicUU?oc=5",
+   "domain": "wavy.com",
+   "outlet": "WAVY.com",
+   "published": "2026-11-05",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": false
   },
   {
@@ -5383,7 +8575,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -5486,7 +8678,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -5514,7 +8706,7 @@
     "support_energy"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -5566,7 +8758,7 @@
     "radioactive_waste"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -5594,7 +8786,7 @@
    ],
    "cues": [],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -5702,7 +8894,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -5730,7 +8922,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -5836,7 +9028,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -5860,8 +9052,32 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
+   "weak": true
+  },
+  {
+   "id": "17b58c6d3709",
+   "title": "What separates those who thrive in the elite from those who are left behind?",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93ZVdTakE3czVSbEFlRUo1dFd6LUlFa2dMYXdrUld3YnVIOGZlWVlDMjJiM2U1VTJ1LUlYdHRiemp0YTdrMUpJaXpVUURGZHRkSUNmVWdSZU5TVWl6dGQwb0U3N2RMSGRiOWp4OGVEWmZZNzFIVElRVU5tS0o?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-03",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": true
   },
   {
@@ -5912,7 +9128,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -5938,7 +9154,7 @@
     "electricity_rates"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -5962,8 +9178,34 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
+   "weak": true
+  },
+  {
+   "id": "cc0291fa366d",
+   "title": "Recall election for Yukon Mayor Brian Pillmore set for Nov. 3",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTVkzSHN6TWttcWwzN1pPMzZEaEVRaHNzY2hycktRWGdzOXJra3d4MVZoVkhwNFpHY0V6Qlo2VnljS1pxaVh1VXU3OHAtUUVoQm5yMDI3MHRNdlVHUk9hWDd4Q0lkblpIc2JpZ0otbldHTGVvUDRqQTR2NzVwc0VuTENWWkhhQW8?oc=5",
+   "domain": "koco.com",
+   "outlet": "KOCO",
+   "published": "2026-11-03",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": true
   },
   {
@@ -5992,7 +9234,7 @@
     "benefits_doubt"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -6023,6 +9265,36 @@
    "weak": false
   },
   {
+   "id": "1a8840dc77bf",
+   "title": "In The Know: Oklahomans head to the polls for midterm elections | Oklahoma Health Care Authority urged to protect SoonerCare coverage | The gap between political rhetoric and policy realities",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzbUFpNTlSZzg0S0R6S2xfclJleGZIcmlHaWpyQjBzVnMwQUwxb2NhVVVrNXdtaWR1aUhhWFJEOThYR042MkI3UUxNOUFmN3Zub2VFLXp6bw?oc=5",
+   "domain": "okpolicy.org",
+   "outlet": "Oklahoma Policy Institute",
+   "published": "2026-11-03",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "health"
+   ],
+   "score": 1,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
    "id": "6dee0d5d2114",
    "title": "Import tax exemption for solar inverters advances in the Chamber of Deputies.",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVE4TGczM3ZLXzJfa3lCUE1kQ21hd1BveG91S0lwWmpYamlEUWhwR2NHMVlwWHd0VHItV0xZTEdOZE9pUXVNNlI1V0duc2UxVXNzcFdtN093SHppOHJUVXBMZkZTYk5uTW9xMDIxdnRueGtLNWF2UGxKWEpMYUZHS0hpWUR1MkxwZjhuaEhB?oc=5",
@@ -6042,7 +9314,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -6128,7 +9400,7 @@
     "tribal"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -6180,7 +9452,7 @@
     "grid_strain"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": true
   },
@@ -6208,7 +9480,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -6234,7 +9506,7 @@
    "via_states": [],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -6266,6 +9538,34 @@
    "last_seen": "2026-11-06",
    "first_seen": "2026-11-06",
    "weak": false
+  },
+  {
+   "id": "fe9bc6819c31",
+   "title": "Who will replace Todd Hiett on the Corporation Commission?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeXBUbExFUUdUbDkydDNsUl9oNEFjNW1qd09xZVR6cFFOMUVScFpVdDZ3anMzRDFCSDhYWW9GQklmcjZ3a2FYZjd4R0t4TlgzeTNNbWxFSUlmdXpXNVdNa1NNd0R6VzBZVzJOMTVRTVdoVWYxY0JsVnM5blJXMjlMZ1NrYmNIYnJzcHM1cjlXblBjVEZQb2pB?oc=5",
+   "domain": "okenergytoday.com",
+   "outlet": "Oklahoma Energy Today",
+   "published": "2026-11-02",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "local_control"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
   },
   {
    "id": "8ae75c212a46",
@@ -6394,6 +9694,62 @@
    "weak": true
   },
   {
+   "id": "6bf6bb06ff25",
+   "title": "Brazilian emissions fall another 6%, bringing the country closer to its Paris Agreement target.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzZSSEpQcGE2LU5YbE9wNVVRdDR0eU5GcGJyLVMxdG13LTNlbzNHd00tbmNpeG5xMkxZdWQzRzd2RFlsNzExV01WUEwxQUNnUW5ibGstSUhTMVI4aFhhMF9EY2p5c0s5OVF1dTVhNl9qYkdzRElBbWNnYWZxTG4tN1pjMTZJa3E4?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-02",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [
+    "concessions"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "05f223a5de84",
+   "title": "Beaver Water District completes 7.2-megawatt solar project to cut costs amid Northwest Arkansas growth",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHR0M2g3Z3poeWE2dk00UHZBZHhDSWlaenhHaW14b2lvQzdWQ1NoMzJwbWk5LWZLZnRXVEhER1dHcldMZW02N29UV3lMSjM4VEpVYlR4X25hNGlUZGU1N0dBRHJuZ3FxX19fRFlkbVNGZVVkbG5BOFVOczBoWGwyLVZtbGZGLS1sMHNJOVVRWnI5OFRjaGpXcw?oc=5",
+   "domain": "nwaonline.com",
+   "outlet": "Northwest Arkansas Democrat-Gazette",
+   "published": "2026-11-02",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar"
+   ],
+   "states": [],
+   "elsewhere": true,
+   "other_states": [
+    "Arkansas"
+   ],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "grid_strain"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
    "id": "1b86c6a9811e",
    "title": "Advanced nuclear energy could be Oklahoma’s next great industry",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaG0tUS1KTjh5dXpKRjFhaUNKTkRhT1NyN3YwdnVJR25ZSWdJWHcyaG9TQlNLQTREWnJqb01KTVBMc2pyTWlCOVZRWmpRd1MzcUtId3NzUlFnM25Ia09UcGZ5MDdlZWFWdDFqMkhlWFN2cHp4SkhlMGFaMHJRRkJlcDVBcUVaVU5UMVBOeVBPZV9Va0tHUlVkYkd0WlNpN0U?oc=5",
@@ -6419,8 +9775,61 @@
     "drainage_erosion"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
+   "weak": false
+  },
+  {
+   "id": "e3ebda751249",
+   "title": "A groundbreaking competition in Brazil challenges university students to design buildings using renewable energy.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNExUQlE4YUJmLTIxcEJLLVdYbU9pNEtOM19VQml3Q3N5OUtXRUVtOTRYX1kwUFdvaUw5RTc1amFwR3VoWXVyUDJOd1V6TFVJMlk2NktxQk5lMkFLSlFDeWpuQ2V1YmlvTkg3aFQ2cWs0UnhSZFd5NGdWRjZnMEdxZm5fT3lNX3k5TzNVRjc1NjZIcW8?oc=5",
+   "domain": "canalsolar.com.br",
+   "outlet": "Canal Solar",
+   "published": "2026-11-02",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "solar_on_water"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [],
+   "cues": [],
+   "score": 0,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
+  },
+  {
+   "id": "c33bb9da5c59",
+   "title": "'Buy us out!' Neighbors of new data center campus say construction has ruined their peace",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaGpPUEFsMXRILUJMWHltRUhTRGMtSzJ1dmw4bTN6SElwNjBYU2R4MkVBQjdvWnZZR0NWWURFaUtyaUFkak1IUm1jQUlyMEs3WENjYXpHOHJOVjRzNDI2VnRfNmloamVMQlNsZjhBVG1IN05Vd0JQYXhXeHp0ZTR1cml4YVFTUVg1dnZqQTNLUHQxdHdTX3hjbWxBQ1dVYmN0WDRvTWxSTE5tMDFwOGl2WUpha0xJMDREWHhnaVlhOU55VjM2ZDNVY2Rob3M3ZW1xUHYteHRtVzB3c1cxVUdrYm1IYzM1S29ET25aWmRXSzNOSmFGaTk5UXNLR1VOWWdoYmU0?oc=5",
+   "domain": "muskogeephoenix.com",
+   "outlet": "Muskogee Phoenix",
+   "published": "2026-11-02",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt",
+    "fairness"
+   ],
+   "score": 2,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
    "weak": false
   },
   {
@@ -6446,9 +9855,37 @@
     "support_energy"
    ],
    "score": 0,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
+  },
+  {
+   "id": "83b255f127d3",
+   "title": "Enid residents launch recall of city leaders who supported data center project",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1lIeDd6OHB1T2YyU0VvNlNqenl1TGNtNnBkWlUtcXhtOXE4RjhYNFRYa2QydXUyRkJnVDNQYkJLY1h6Z2VTb0ZFTUVwSFhRNTJXOE1xZHJPY0NtUG1aMV8tSDFlM3lNajljel9vUnlVZDV3cEFhcmhIaGJrNGhQUF9vVlBYMzBWSTF2QXZCNHA0eEJGY2pwa2E3VkpQOEZoU01iTnlBRGkzNzlzRF9lZWpFQQ?oc=5",
+   "domain": "okenergytoday.com",
+   "outlet": "Oklahoma Energy Today",
+   "published": "2026-11-01",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
   },
   {
    "id": "e8370c35c1bc",
@@ -6500,7 +9937,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -6554,7 +9991,7 @@
     "tax_abatement"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -6583,7 +10020,7 @@
     "land_use_conflict"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": false
   },
@@ -6630,11 +10067,11 @@
    "counties": [],
    "via_states": [],
    "cues": [
-    "support_energy",
-    "grid_strain"
+    "grid_strain",
+    "support_energy"
    ],
    "score": 0,
-   "last_seen": "2026-10-30",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": true
   },
@@ -6712,7 +10149,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-10-30",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
   },
@@ -6742,7 +10179,7 @@
     "benefits_doubt"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
   },
@@ -6772,7 +10209,7 @@
     "benefits_doubt"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
   },
@@ -6832,7 +10269,7 @@
     "tribal"
    ],
    "score": 1,
-   "last_seen": "2026-10-30",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": true
   },
@@ -6856,7 +10293,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -6913,6 +10350,35 @@
    "weak": true
   },
   {
+   "id": "670dc786a49c",
+   "title": "Data center foes target city leaders for recall, seek to undo rezoning",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZGNjeDF3bkJVYmNMYmNadnRVenlrZ0pXOHltLVNTdXBNMUgyR19SQTE3WnBzQTdUSlh4X1Zwek4ycVJFUVhzQ2pvS0ZYeThPM2UwN0Z5d1BWMlB4MkxfNmJPZTlOR21TeTk3dlNxckNCVjVULVFkYTJMZGJ2TF81QUhnWjZJQ2paLTFONlJ5NDhJZXJrT0Z6NWcta0ZaWHgzYjVabTJ1X1ZLUFpZazZKZ3ktc19NbExCX2E4YzR6akFtRnRPWjRrQ0NJWU81MUpEdzJlVmYwbzF1bTNOV0otaTFuVQ?oc=5",
+   "domain": "enidnews.com",
+   "outlet": "Enidnews.com",
+   "published": "2026-10-30",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "data_center"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [
+    "benefits_doubt",
+    "land_use_conflict"
+   ],
+   "score": 3,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": false
+  },
+  {
    "id": "dad471c92834",
    "title": "Data Center Customer Ratepayer Protection Act of 2026",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ1FLQVFwampSVF9wOTJ3NGJTSGoxV3YzUDQzS2JZcVp1bkN1TGFMSDRzSjZwdFNHUy1ZMzFtTmJuNjAxa2s2STFVZzhGZHphRzlRN3c3ZlRJanVXeGN6bEpUdzJMUVdIZHRxcl9haHFYUXptaXRvVmZTUWFGaVd5UG8wS1M2TDdGa3hnZklsYTRTSlo3TkRsQnJaWjlmYUg5VHpOMHZOeFJFOU1vVWFpOXVlRE5IOHE5M2RjQU9hSFBfdw?oc=5",
@@ -6937,7 +10403,7 @@
     "electricity_rates"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": false
   },
@@ -6961,7 +10427,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-13",
    "weak": true
   },
@@ -7014,9 +10480,37 @@
    "via_states": [],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
+  },
+  {
+   "id": "a20a07d7b842",
+   "title": "BA man arrested following Wagoner County child exploitation investigation",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcEpHTFExUmowZGNORzlibVJYUkFfZXZIVXFpM1FCcmZMeDFIa3MxNlV4VDc3NUNHZEo5SjZHNUJwbXc3R0xuN3p5Vnc3SDJxd3FwQkQ5M0ZlcWNTeFVVTktta1NEdy1FWE8xNXRvMUk1dlIwbnFHSEJuVl9ZUVV4WkZTSURYaDVLTlpwZnNEazdwVG5sR3NndkR4VlFYX0M4STZFdm5mX1FqX283UUJZNlpR?oc=5",
+   "domain": "ktul.com",
+   "outlet": "KTUL",
+   "published": "2026-10-30",
+   "sources": [
+    "googlenews"
+   ],
+   "topics": [
+    "nuclear"
+   ],
+   "states": [],
+   "elsewhere": false,
+   "other_states": [],
+   "counties": [
+    "Wagoner County"
+   ],
+   "via_states": [
+    "Oklahoma"
+   ],
+   "cues": [],
+   "score": 1,
+   "last_seen": "2026-11-27",
+   "first_seen": "2026-11-27",
+   "weak": true
   },
   {
    "id": "615fda3a2d0e",
@@ -7042,7 +10536,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -7096,7 +10590,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -7124,7 +10618,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-20",
    "weak": false
   },
@@ -7178,7 +10672,7 @@
    ],
    "cues": [],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
   },
@@ -7206,7 +10700,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-10-30",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
   },
@@ -7295,7 +10789,7 @@
     "fairness"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
   },
@@ -7324,7 +10818,7 @@
     "land_use_conflict"
    ],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
   },
@@ -7355,7 +10849,7 @@
     "land_use_conflict"
    ],
    "score": 5,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
   },
@@ -7407,7 +10901,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
   },
@@ -7566,7 +11060,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
   },
@@ -7590,7 +11084,7 @@
    "via_states": [],
    "cues": [],
    "score": 0,
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-11-06",
    "weak": true
   },
@@ -7640,7 +11134,7 @@
     "tribal"
    ],
    "score": 0,
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": true
   },
@@ -8401,7 +11895,7 @@
     "land_use_conflict"
    ],
    "score": 4,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-30",
    "weak": false
   },
@@ -13947,7 +17441,7 @@
    ],
    "cues": [],
    "score": 2,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-23",
    "weak": false
   },
@@ -16078,7 +19572,7 @@
     "benefits_doubt"
    ],
    "score": 2,
-   "last_seen": "2026-10-30",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-16",
    "weak": false
   },
@@ -16190,7 +19684,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-16",
    "weak": false
   },
@@ -16304,7 +19798,7 @@
     "benefits_doubt"
    ],
    "score": 3,
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-16",
    "weak": false
   },
@@ -20115,7 +23609,7 @@
     "local_control"
    ],
    "score": 3,
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-10-09",
    "weak": false
   },
@@ -38473,7 +41967,7 @@
    ],
    "cues": [],
    "score": 1,
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-09-14",
    "weak": true
   },
@@ -41823,7 +45317,7 @@
     "support_jobs"
    ],
    "score": 0,
-   "last_seen": "2026-09-18",
+   "last_seen": "2026-11-27",
    "first_seen": "2026-09-18",
    "weak": true
   },
